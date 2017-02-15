@@ -21,7 +21,7 @@ plus sign at right top corner(change to Create_Activity)
 
 (After clicking VIEW Option)**View_Activity**(*TBD*):
 - Edit(**01.05.01**)
-- Delete(**01.06.01**)
+- Delete(** 01.06.01 **)
 
 Feb/09/2017
 ---------------
