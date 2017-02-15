@@ -22,6 +22,6 @@ Welcome to the BugFree wiki!
 
 * [Installation]()
 
-* [Contribution Code]()
+* [Contribution Code](https://github.com/CMPUT301W17T01/BugFree/wiki/Contribution-Code)
 
 
