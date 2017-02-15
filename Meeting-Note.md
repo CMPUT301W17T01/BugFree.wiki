@@ -30,7 +30,19 @@ Discussed and designed the UIs together again, and almost came up with a brief U
 **Create_Activity**(Mood_Event):
 - Current Date and Time, (required  **01.01.01**)
 - Emotional state (required **01.02.01**):
-   1. Includes: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.(at least)
-   2. Depicted and distinguished by：consistent emoticons and colors in any view.
+   1. **Includes**: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.(at least)
+   2. **Depicted and distinguished by**：consistent emoticons and colors in any view.
+- Optional trigger, ????(required  **01.01.01**)
+- The reason:
+   1. Textual (limit to 20 chars or 3 words ) (is this optional???) (**02.01.01**)
+- A picture: (under 65536 bytes ~=65KB) (is this optional???)(**02.02.01**)
+- Optional social situation: alone, with one other person, two to several people, or with a crowd.(**02.04.01**)
+- Optional location:(**06.01.01**)
+- Filter_Activity**(**04.02.01-04.02.03**)
+   1. Right pull menu
+- My_main_page_activity()**
+   1. Only check own post
+   2. follower and follow
+   3. Filter Function
 
 
