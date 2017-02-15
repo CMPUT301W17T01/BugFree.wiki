@@ -8,7 +8,7 @@ Trigger       | Click on add mood event button
 Precondition  | Want to record a mood event
 Postcondition | Mood event added and shows the date and time,  a required emotional state, optional trigger, and optional social situation. Emotional states has been chosen(anger, confusion, disgust, fear, happiness, sadness, shame, and surprise).
 Basic Flow    | <ol><li>System start a new activity which allows user to input text, add pic, choose mood state, social situation, trigger and location.</li><li>User input text</li><li>User add picture</li><li>User click on the pull down menu</li><li>System shows the items in the pull down menu for user to choose</li><li>User choose a mood state given by the system</li><li>User click on the Social Situation pull down menu</li><li>System shows the social situation for user to choose</li><li>User choose a social situation</li><li>User input the trigger</li><li>User click on the Location</li><li>System shows a list of the current location of the user</li><li>User choose a location</li><li>User click on the ‘check’ button on the top right corner</li><li>System change the activity to the main activity and shows the current mood event of the user</li></ol>
-Exceptions    | <ul><li></li></ul>
-Related Use Cases | 
+Exceptions    | <ul><li>Can’t add mood event</li><li>The size of picture exceed the limit</li></ul>
+Related Use Cases | US 02.01.01 US 02.02.01 US 02.03.01 US 02.04.01 
 Related User Stories | US 01.01.01 & US 01.01.02 & US 02.04.01
 Test Cases    | 
