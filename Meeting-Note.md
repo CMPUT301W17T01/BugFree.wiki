@@ -40,7 +40,7 @@ Discussed and designed the UIs together again, and almost came up with a brief U
 - Optional location:(**06.01.01**)
 - Filter_Activity**(**04.02.01-04.02.03**)
    1. Right pull menu
-- My_main_page_activity()**
+- My_main_page_activity()
    1. Only check own post
    2. follower and follow
    3. Filter Function
