@@ -1,7 +1,7 @@
 meeting note
 ============
 
-**Feb/08/2017**
+Feb/08/2017
 ---------------
 Discussed and designed the UIs together, and got a draft UI pattern.
 
@@ -22,3 +22,15 @@ plus sign at right top corner(change to Create_Activity)
 (After clicking VIEW Option)**View_Activity**(*TBD*):
 - Edit(**01.05.01**)
 - Delete(**01.06.01**)
+
+Feb/09/2017
+---------------
+Discussed and designed the UIs together again, and almost came up with a brief UI plan.
+
+**Create_Activity**(Mood_Event):
+- Current Date and Time, (required  **01.01.01**)
+- Emotional state (required **01.02.01**):
+   1. Includes: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.(at least)
+- Depicted and distinguished by：consistent emoticons and colors in any view.
+
+
