@@ -12,3 +12,18 @@ Exceptions    | <ul><li>Can’t add mood event</li><li>The size of picture excee
 Related Use Cases | UC 02.01.01 & UC 02.02.01 & UC 02.03.01 & UC 02.04.01 
 Related User Stories | US 01.01.01 & US 01.01.02 & US 02.04.01
 Test Cases    | 
+
+### UC 01.02
+Item          | Description
+:-----------: | :----------------
+Title         |   Delete Mood Event
+Primary Actor | User
+Goal          | Delete a  mood event for the user
+Trigger       | Click on delete event button
+Precondition  | Want to delete the mood event
+Postcondition | Selected mood will be removed from the Mood History list.
+Basic Flow    | <ol><li>The delete button of a selected mood is pressed in the Main page or View Details page</li><li>The selected mood will be removed from Mood History List</li><li>Refresh the Mood History List</li></ol>
+Exceptions    | <ul><li>The mood doesn’t belong to the user, cannot be deleted</li></ul>
+Related Use Cases | UC 01.04
+Related User Stories | US 01.06.01
+Test Cases    | 
