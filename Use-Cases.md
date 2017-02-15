@@ -1,4 +1,4 @@
-### US 1.1
+### UC 1.1
 Item          | Description
 :-----------: | :----------------
 Title         |   Add Mood Event
