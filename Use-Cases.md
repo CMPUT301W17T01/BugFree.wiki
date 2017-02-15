@@ -1,6 +1,6 @@
 ### US 01.01.01
 
-Item          | 
+Item          | Description
 :-----------: | :----------------
 Title         | 
 Primary Actor | 
