@@ -27,3 +27,18 @@ Exceptions    | <ul><li>The mood doesn’t belong to the user, cannot be deleted
 Related Use Cases | UC 01.04
 Related User Stories | US 01.06.01
 Test Cases    | 
+
+### UC 01.03
+Item          | Description
+:-----------: | :----------------
+Title         |   Edit  Mood Event
+Primary Actor | User
+Goal          | Edit the details of a given mood event of mine
+Trigger       | Click the menu and select the edit 
+Precondition  | User wants to edit one of his/her own post
+Postcondition | The selected moods are available to change and save on Mood History.
+Basic Flow    | <ol><li>Clicked the menu button at the right top corner</li><li>Go to the add_activity </li><li>The posted text and picture will be sent to this activity and show on the screen </li><li>Users are available to change the picture and posted information</li><li>Update the changed data to the Mood History List</li><li>Refresh the Mood History List</li></ol>
+Exceptions    | <ul><li>If the mood doesn’t belong to the user, cannot be edited</li></ul>
+Related Use Cases | UC 01.01
+Related User Stories | US 01.05.01
+Test Cases    | 
