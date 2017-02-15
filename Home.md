@@ -11,11 +11,6 @@ Welcome to the BugFree wiki!
 
 * [Glossary]()
 
-* Information Sources
-    - [Android Resources]()
-    - [Competitive Products]()
-    - [Elastic Search Java API]()
-
 * [Acknowledgments](https://github.com/CMPUT301W17T01/BugFree/wiki/Acknowledgments)
 
 * [Meeting Note]()
