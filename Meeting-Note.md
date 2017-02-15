@@ -38,7 +38,7 @@ Discussed and designed the UIs together again, and almost came up with a brief U
 - A picture: (under 65536 bytes ~=65KB) (is this optional???)(**02.02.01**)
 - Optional social situation: alone, with one other person, two to several people, or with a crowd.(**02.04.01**)
 - Optional location:(**06.01.01**)
-- Filter_Activity**(**04.02.01-04.02.03**)
+- Filter_Activity**(**04.02.01 to 04.02.03**)
    1. Right pull menu
 - My_main_page_activity()
    1. Only check own post
