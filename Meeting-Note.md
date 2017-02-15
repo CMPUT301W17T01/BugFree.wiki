@@ -31,6 +31,6 @@ Discussed and designed the UIs together again, and almost came up with a brief U
 - Current Date and Time, (required  **01.01.01**)
 - Emotional state (required **01.02.01**):
    1. Includes: anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.(at least)
-- Depicted and distinguished by：consistent emoticons and colors in any view.
+   2. Depicted and distinguished by：consistent emoticons and colors in any view.
 
 
