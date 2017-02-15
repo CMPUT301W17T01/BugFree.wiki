@@ -16,7 +16,7 @@ Welcome to the BugFree wiki!
     - [Competitive Products]()
     - [Elastic Search Java API]()
 
-* [Acknowledgments]()
+* [Acknowledgments](https://github.com/CMPUT301W17T01/BugFree/wiki/Acknowledgments)
 
 * [Meeting Note]()
 
