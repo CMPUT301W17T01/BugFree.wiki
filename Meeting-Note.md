@@ -3,7 +3,7 @@ meeting note
 
 Feb/08/2017
 ---------------
-Discussed and designed the UIs together, and got a draft UI pattern.
+Discussed and designed the UIs together, and got a breif UI pattern.
 
 **Main UI**: login(sign up; sign in)  (forgot password?? Remember user?? )
 (unique user name)
@@ -25,7 +25,7 @@ plus sign at right top corner(change to Create_Activity)
 
 Feb/09/2017
 ---------------
-Discussed and designed the UIs together again, and almost came up with a brief UI plan.
+Discussed and designed the UIs together again, and came up with an almost completed UI plan.
 
 **Create_Activity**(Mood_Event):
 - Current Date and Time, (required  **01.01.01**)
@@ -44,5 +44,4 @@ Discussed and designed the UIs together again, and almost came up with a brief U
    1. Only check own post
    2. follower and follow
    3. Filter Function
-
 
