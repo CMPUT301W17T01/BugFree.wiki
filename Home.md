@@ -1,7 +1,7 @@
 Welcome to the Unter wiki!
 
 * Requirements Specification
-    - [Use Cases]()
+    - [Use Cases](https://github.com/CMPUT301W17T01/BugFree/wiki/Use-Cases)
     - [Test Cases](https://github.com/CMPUT301F16T18/Unter/wiki/Test-Cases)
 * [User Interface and Storyboard](https://github.com/CMPUT301F16T18/Unter/wiki/UI-Mockup-and-Storyboard)
 
