@@ -6,7 +6,7 @@
 - [ ] 01.04 View Mood Event
 - [ ] 01.05 View all mood history list
 
- -----------------------------
+ --
 
 - [ ] 02.01 Add textual explanation
 - [ ] 02.02 Add photo 
