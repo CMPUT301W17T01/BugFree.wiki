@@ -173,7 +173,73 @@ Trigger       | Click the sign in button
 Precondition  | User already had a account
 Postcondition | sign in the account of user
 Basic Flow    | <ol><li>System shows the EditText where user enter the username</li><li>User enter the username</li><li>System check the username show all the user’s data in next screen </li></ol>
-Exceptions    | <ul><li>Can’t find the username</li><li></li></ul>
+Exceptions    | <ul><li>Can’t find the username</li></ul>
 Related Use Cases | 
 Related User Stories | US 03.01.01
-Test Cases | UC 
+Test Cases | 
+
+
+### UC 04.01
+Item          | Description
+:-----------: | :----------------
+Title         |   Filter  Mood Event
+Primary Actor | User
+Goal          | Filter the mood history event in new order.
+Trigger       | Click the filter button in main page
+Precondition  | User wants to filter the mood history list in a new order.
+Postcondition | The mood history will be filtered in a new order.
+Basic Flow    | <ol><li>Clicked the filter button</li><li>Choose from two options: 1. My History List; 2. Following List.</li><li>Display the list of the most recent mood events, sorted by date and time, in reverse chronological order (most recent coming first).</li><li>Choose from three options(checkbox):  1. Show Latest Moods; 2. Show Moods with particular emotional state; 3. Show Moods whose reason contains a given word.</li><li>Page refresh and show the mood list after filtering.</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | 
+Related User Stories | US 04.02.01 & US 04.03.01 & US 04.04.01 &US 05.03.01 & US 05.04.01 & US 05.05.01 & US 05.06.01
+Test Cases    | 
+
+
+
+### UC 05.01
+Item          | Description
+:-----------: | :----------------
+Title         |  View another participant following permission.(Follower)
+Primary Actor | User
+Goal          | Accept or decline the participant’s permission.
+Trigger       | Click the notification tab.
+Precondition  | Another participant ask to follow the user.
+Postcondition |  A new follower is added/ isn’t added.
+Basic Flow    | <ol><li>Clicked the notification button</li><li>Show a list of pending permission from other participants</li><li>Each participant with two options: Accept and Decline</li>Once the Accept option is chosen: A new follower is added. Once the Decline option is chosen: stay the same</ol>
+Exceptions    | <ul></ul>
+Related Use Cases | 
+Related User Stories | US 05.02.01
+Test Cases    | 
+
+
+
+### UC 05.02
+Item          | Description
+:-----------: | :----------------
+Title         |  View the followers list.
+Primary Actor | User
+Goal          | Check the followers who are following the user.
+Trigger       | Click the friends menu from the drawer, and click the Follower tap.
+Precondition  | User on the other interface.
+Postcondition | Jump to user’s follower’s list.
+Basic Flow    | <ol><li>Clicked the filter button</li><li>Choose from the friends option</li><li>Click the Follower tab</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | 
+Related User Stories | US 04.02.01 & US 04.03.01 & US 04.04.01 & US 05.02.01
+Test Cases    | 
+
+
+### UC 05.03
+Item          | Description
+:-----------: | :----------------
+Title         |  View the follow list.
+Primary Actor | User
+Goal          | Check the follow that the user are following to.
+Trigger       | Click the friends menu from the drawer, and click the Follower tap.
+Precondition  | User on the other interface.
+Postcondition | Jump to user’s follower’s list.
+Basic Flow    | <ol><li>Clicked the filter button</li><li>Choose from the friends option</li><li>Click the Following tab</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | 
+Related User Stories | US 04.02.01 & US 04.03.01 & US 04.04.01 & US 05.01.01
+Test Cases    | 
