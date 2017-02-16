@@ -67,13 +67,14 @@ We also discussed about release plan.
 - Main Activity
 - Filter Activity
 - Friend Activity
+
  We decided to release the following function on project part 5:
+
 -Map Activity
 -Synchronization Activity
 
-(Refer to Release Plan)
+(Refer to Release Plan)</n>
 We have also started a prototype of StoryBoard.
 
----
 
 
