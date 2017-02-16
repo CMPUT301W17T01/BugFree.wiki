@@ -73,6 +73,8 @@ Exceptions    | <ul><li>If the mood doesn’t belong to the user, cannot be edit
 Related Use Cases | UC 01.01 & UC 01.04
 Related User Stories | US 01.05.01
 Test Cases    | 
+
+
 ### UC 01.04
 Item          | Description
 :-----------: | :----------------
