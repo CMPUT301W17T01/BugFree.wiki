@@ -6,17 +6,26 @@
 - [ ] 01.03 Edit Mood Event
 - [ ] 01.04 View Mood Event
 - [ ] 01.05 View all mood history list
+
  -----------------------------
+
 - [ ] 02.01 Add textual explanation
 - [ ] 02.02 Add photo 
 - [ ] 02.03 Add social situation
+
 -----------------------------
+
 - [ ] 03.01 Sign up
 - [ ] 03.02 Sign in
+
 -----------------------------
-- [ ] 04.01 Filter Mood Event     
+
+- [ ] 04.01 Filter Mood Event 
+    
 ------------------------------
+
 - [ ] 05.01 View another participant following permission.(Follower)
 - [ ] 05.02 View the followers list 
 - [ ] 05.03 View the follow list
+
 ------------------------------
