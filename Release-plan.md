@@ -40,3 +40,10 @@
 - [ ] UC 05.03 View the follow list
 
 ------------------------------
+##For Project Part 5: 
+
+###Map Activity
+ - [ ] UC 06.02 View filtered mood map
+
+###Edit Activity
+ - [ ] UC 06.01 Add location
