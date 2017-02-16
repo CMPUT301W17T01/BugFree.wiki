@@ -1,9 +1,17 @@
 ##For Project Part 4: 
 
-#Login page
+###Login Page
 
 - [ ] 03.01 Sign up
 - [ ] 03.02 Sign in
+
+-----------------------------
+
+###Edit Activity
+
+- [ ] 02.01 Add textual explanation
+- [ ] 02.02 Add photo 
+- [ ] 02.03 Add social situation
 
 -----------------------------
 
@@ -15,11 +23,7 @@
 
  --
 
-- [ ] 02.01 Add textual explanation
-- [ ] 02.02 Add photo 
-- [ ] 02.03 Add social situation
 
------------------------------
 
 
 
