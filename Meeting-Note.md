@@ -44,4 +44,32 @@ Discussed and designed the UIs together again, and came up with an almost comple
    1. Only check own post
    2. follower and follow
    3. Filter Function
+---
+
+Feb/15/2017
+---------------
+We discussed about how to write User Cases, we decided to number them according to function category.
+There are six category in total:
+1.About mood event (creation, deletion,edition etc.)
+2.About user input of mood event specifications
+3.Login option
+4.Filter
+5.Follow relationship
+6.Map
+7.Synchronization
+(Refer to Requirements Speciation-> Use Cases)
+We also discussed about release plan.
+ We decided to release the following function on project part 4:
+- Login page
+- Edit Activity
+- Main Activity
+- Filter Activity
+- Friend Activity
+ We decided to release the following function on project part 5:
+-Map Activity
+-Synchronization Activity
+(Refer to Release Plan)
+We have also started a prototype of StoryBoard.
+---
+
 
