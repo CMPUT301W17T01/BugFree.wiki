@@ -3,7 +3,7 @@
 # Catalogue 
 
 - [ ] Mercury
-- [x] Venus
+- [ ] Venus
 - [x] Earth (Orbit/Moon)
 - [x] Mars
 - [ ] Jupiter
@@ -11,7 +11,7 @@
 - [ ] Uranus
 - [ ] Neptune
 - [ ] Comet Haley
-- [ ]01.01 Add Mood Event
+- [ ] 01.01 Add Mood Event
 <ul><li>01.02 Delete Mood Event</li>
 <li>01.03 Edit Mood Event</li>
 <li>01.04 View Mood Event</li>
