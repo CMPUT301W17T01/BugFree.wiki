@@ -70,6 +70,7 @@ We also discussed about release plan.
  We decided to release the following function on project part 5:
 -Map Activity
 -Synchronization Activity
+
 (Refer to Release Plan)
 We have also started a prototype of StoryBoard.
 ---
