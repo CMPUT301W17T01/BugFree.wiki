@@ -2,8 +2,8 @@
 
 # Catalogue 
 
-<ul><li>- [ ]01.01 Add Mood Event</li>
-<li>01.02 Delete Mood Event</li>
+- [ ]01.01 Add Mood Event
+<ul><li>01.02 Delete Mood Event</li>
 <li>01.03 Edit Mood Event</li>
 <li>01.04 View Mood Event</li>
 <li>01.05 View all mood history list</li> </ul>
