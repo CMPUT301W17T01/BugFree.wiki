@@ -43,3 +43,59 @@ Exceptions    | <ul><li>If the mood doesn’t belong to the user, cannot be edit
 Related Use Cases | UC 01.01 & UC 01.04
 Related User Stories | US 01.05.01
 Test Cases    | 
+### UC 01.04
+Item          | Description
+:-----------: | :----------------
+Title         |   View Mood Event
+Primary Actor | User
+Goal          | View the details of a given mood event of mine
+Trigger       | Press the Mood which the user want to view.
+Precondition  |  The user wants to view the details and the mood exits.
+Postcondition | The details/attributes of a mood will be shown in a new page.
+Basic Flow    | <ol><li>The mood is selected in the Main page</li><li>The available details will be shown in a new page</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | 
+Related User Stories | US 01.04.01
+Test Cases    | 
+
+
+
+
+
+
+
+### UC 01.05
+Item          | Description
+:-----------: | :----------------
+Title         |   View all mood history list
+Primary Actor | User
+Goal          | View all mood history list (include mine and followers)
+Trigger       | Click home button
+Precondition  | User want to see all mood history about list himself/herself and his/her follower(s)
+Postcondition | User see the all mood history list
+Basic Flow    | <ol><li>User clicked the home button in the main menu</li><li>System shows mood history list includes User and followers</li></ol>
+Exceptions    | <ul><li></li></ul>
+Related Use Cases | UC 01.01 & UC 01.02 & UC 01.03 & UC 01.04 & UC 04.01
+Related User Stories | US 01.02.01 & US 01.03.01 & US 01.05.01 & US 01.06.01 
+Test Cases | 
+
+
+
+
+
+
+
+### UC 02.01
+Item          | Description
+:-----------: | :----------------
+Title         |   Add textual explanation
+Primary Actor | User
+Goal          | Add textual explanation to explain the mood
+Trigger       | Click on the input box
+Precondition  | The input box is blank
+Postcondition | Shows the input of the user
+Basic Flow    | <ol><li>User click on the text box</li><li>User input text(20 characters or 3 words)</li><li>System store the text in the database</li></ol>
+Exceptions    | <ul><li>Text too long</li></ul>
+Related Use Cases | UC 01.01
+Related User Stories | US 01.01.01
+Test Cases | 
