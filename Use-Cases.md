@@ -53,7 +53,7 @@ Trigger       | Press the Mood which the user want to view.
 Precondition  |  The user wants to view the details and the mood exits.
 Postcondition | The details/attributes of a mood will be shown in a new page.
 Basic Flow    | <ol><li>The mood is selected in the Main page</li><li>The available details will be shown in a new page</li></ol>
-Exceptions    | <ul><li>The mood doesn’t belong to the user, cannot be deleted</li></ul>
+Exceptions    | <ul></ul>
 Related Use Cases | 
 Related User Stories | US 01.04.01
 Test Cases    | 
