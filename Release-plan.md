@@ -48,3 +48,6 @@
 
 ###Edit Activity
  - [ ] UC 06.01 Add location
+
+###Synchronization Activity
+ - [ ] UC 07.01 Offline
