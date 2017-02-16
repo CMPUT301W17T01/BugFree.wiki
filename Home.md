@@ -1,4 +1,4 @@
-Welcome to the Unter wiki!
+Welcome to the Bugfree wiki!
 
 * Requirements Specification
     - [Use Cases](https://github.com/CMPUT301W17T01/BugFree/wiki/Use-Cases)
