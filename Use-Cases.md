@@ -99,3 +99,81 @@ Exceptions    | <ul><li>Text too long</li></ul>
 Related Use Cases | UC 01.01
 Related User Stories | US 01.01.01
 Test Cases | 
+### UC 02.02
+Item          | Description
+:-----------: | :----------------
+Title         |   Add photo
+Primary Actor | User
+Goal          | Add a picture to express the reason why for a mood event
+Trigger       | Click on add picture button
+Precondition  | There is no picture in the activity
+Postcondition | A picture added for the user
+Basic Flow    | <ol><li>User click on the add picture button</li><li>System open the photograph album</li><li>User choose a photo</li><li>System check the size of the photo, raise an exception if the size is too large</li><li>System shows the picture in the add activity</li></ol>
+Exceptions    | <ul><li>Photo size larger than 65536 bytes</li></ul>
+Related Use Cases | UC 01.01.01
+Related User Stories | US 02.02.01 & US 02.03.01
+Test Cases    | 
+
+### UC 02.03
+Item          | Description
+:-----------: | :----------------
+Title         |   Add social situation
+Primary Actor | User
+Goal          | Add a  social situation for the user
+Trigger       | Click on the pull down menu of Social Situation
+Precondition  | The social situation is blank
+Postcondition | The social situation is chosen by the user
+Basic Flow    | <ol><li>User click on the pull down menu of Social Situation</li><li>System stores the social situation of the user into the database</li></ol>
+Exceptions    | <ul><li>The social situation is unselected</li></ul>
+Related Use Cases | UC 01.01
+Related User Stories | US 02.04.01
+Test Cases | 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### UC 03.01
+Item          | Description
+:-----------: | :----------------
+Title         |  Sign up 
+Primary Actor | User
+Goal          | Add new account for user
+Trigger       | Click sign up
+Precondition  | new user or exist user who want a new account
+Postcondition | get a new account with unique username
+Basic Flow    | <ol><li>System prompt “No account yet? Create one</li><li>User clicks the link of “No account yet? Create one”</li><li>System shows the EditText Username </li><li>User type in his/her unique username</li><li>User clicks sign up button</li></ol>
+Exceptions    | <ul><li>the Username which User sign up is used by other user </li></ul>
+Related Use Cases | 
+Related User Stories | US 03.01.01
+Test Cases | 
+
+
+
+
+
+
+### UC 03.02
+Item          | Description
+:-----------: | :----------------
+Title         |   Sign in 
+Primary Actor | User
+Goal          | Sign in the user’s account
+Trigger       | Click the sign in button 
+Precondition  | User already had a account
+Postcondition | sign in the account of user
+Basic Flow    | <ol><li>System shows the EditText where user enter the username</li><li>User enter the username</li><li>System check the username show all the user’s data in next screen </li></ol>
+Exceptions    | <ul><li>Can’t find the username</li><li></li></ul>
+Related Use Cases | 
+Related User Stories | US 03.01.01
+Test Cases | UC 
