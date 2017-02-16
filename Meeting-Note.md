@@ -50,13 +50,15 @@ Feb/15/2017
 ---------------
 We discussed about how to write User Cases, we decided to number them according to function category.
 There are six category in total:
-1.About mood event (creation, deletion,edition etc.)
-2.About user input of mood event specifications
-3.Login option
-4.Filter
-5.Follow relationship
-6.Map
-7.Synchronization
+<ol>
+<li>About mood event (creation, deletion,edition etc.)</li>
+<li>About user input of mood event specifications</li>
+<li>Login option</li>
+<li>Filter</li>
+<li>Follow relationship</li>
+<li>Map</li>
+<li>Synchronization</li>
+</ol>
 (Refer to Requirements Speciation-> Use Cases)
 We also discussed about release plan.
  We decided to release the following function on project part 4:
