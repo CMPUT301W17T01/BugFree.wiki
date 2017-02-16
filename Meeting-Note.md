@@ -69,9 +69,8 @@ We also discussed about release plan.
 - Friend Activity
 
  We decided to release the following function on project part 5:
-
--Map Activity
--Synchronization Activity
+- Map Activity
+- Synchronization Activity
 
 (Refer to Release Plan)</n>
 We have also started a prototype of StoryBoard.
