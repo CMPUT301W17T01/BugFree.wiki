@@ -60,6 +60,7 @@ There are six category in total:
 <li>Synchronization</li>
 </ol>
 (Refer to Requirements Speciation-> Use Cases)
+
 We also discussed about release plan.
 
 We decided to release the following function on project part 4:
@@ -72,6 +73,7 @@ We decided to release the following function on project part 4:
 We decided to release the following function on project part 5:
 - Map Activity
 - Synchronization Activity
+
 (Refer to Release Plan)
 
 We have also started a prototype of StoryBoard.
