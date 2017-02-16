@@ -12,7 +12,8 @@
 <li>02.03 Add social situation</li> </ul>
 -----------------------------
 <ul><li>03.01 Sign up</li>
-<li>03.02 Sign in</li></ul>
+<li>03.02 Sign in</li>
+<li>03.03 Log out</li></ul>
 -----------------------------
 <ul><li>04.01 Filter Mood Event</li></ul>     
 ------------------------------
