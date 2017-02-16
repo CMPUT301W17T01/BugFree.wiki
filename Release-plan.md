@@ -1,5 +1,12 @@
 ##For Project Part 4: 
 
+#Login page
+
+- [ ] 03.01 Sign up
+- [ ] 03.02 Sign in
+
+-----------------------------
+
 - [ ] 01.01 Add Mood Event
 - [ ] 01.02 Delete Mood Event
 - [ ] 01.03 Edit Mood Event
@@ -14,10 +21,7 @@
 
 -----------------------------
 
-- [ ] 03.01 Sign up
-- [ ] 03.02 Sign in
 
------------------------------
 
 - [ ] 04.01 Filter Mood Event 
     
