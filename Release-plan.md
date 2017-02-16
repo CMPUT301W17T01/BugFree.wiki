@@ -1,7 +1,7 @@
 # Release plan
 
 # Catalogue 
-### UC Menu
+### Release Plan
 
 <ul><li> 01.01 Add Mood Event</li>
 <li>01.02 Delete Mood Event</li>
@@ -21,9 +21,4 @@
 <ul><li>05.01 View another participant following permission.(Follower)</li>
 <li>05.02 View the followers list</li> 
 <li>05.03 View the follow list</li> </ul>
-------------------------------
-<ul><li>06.01 Add location</li>
-<li>06.02 View filtered mood map</li></ul>
-------------------------------
-<ul><li>07.01 Offline</li></ul>
 ------------------------------
