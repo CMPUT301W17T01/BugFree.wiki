@@ -74,7 +74,7 @@ Trigger       | Click home button
 Precondition  | User want to see all mood history about list himself/herself and his/her follower(s)
 Postcondition | User see the all mood history list
 Basic Flow    | <ol><li>User clicked the home button in the main menu</li><li>System shows mood history list includes User and followers</li></ol>
-Exceptions    | <ul><li></li></ul>
+Exceptions    | <ul></ul>
 Related Use Cases | UC 01.01 & UC 01.02 & UC 01.03 & UC 01.04 & UC 04.01
 Related User Stories | US 01.02.01 & US 01.03.01 & US 01.05.01 & US 01.06.01 
 Test Cases | 
