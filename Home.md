@@ -9,6 +9,8 @@ Welcome to the Unter wiki!
 
 * [Glossary](https://github.com/CMPUT301W17T01/BugFree/wiki/Glossary)
 
+* [Release plan](https://github.com/CMPUT301W17T01/BugFree/wiki/Release-plan)
+
 * [Acknowledgments](https://github.com/CMPUT301W17T01/BugFree/wiki/Acknowledgments)
 
 * [Meeting Note](https://github.com/CMPUT301W17T01/BugFree/wiki/Meeting-Note)
