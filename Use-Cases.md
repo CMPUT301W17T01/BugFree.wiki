@@ -243,3 +243,50 @@ Exceptions    | <ul></ul>
 Related Use Cases | 
 Related User Stories | US 04.02.01 & US 04.03.01 & US 04.04.01 & US 05.01.01
 Test Cases    | 
+
+### UC 06.01
+Item          | Description
+:-----------: | :----------------
+Title         |   Add location
+Primary Actor | User
+Goal          | Add the current location of the user
+Trigger       | Click on location button
+Precondition  | The location will not be shown
+Postcondition | The current location of the user will be shown
+Basic Flow    | <ol><li>User click on the Location button</li><li>System starts a new activity shows the map and the current location of the user</li><li>User choose to use the current location or change to another location</li></ol>
+Exceptions    | <ul><li>Lost connection</li></ul>
+Related Use Cases | UC 01.01& UC 06.02
+Related User Stories | US 06.01.01 & US 06.02.01
+Test Cases    | 
+
+### UC 06.02
+Item          | Description
+:-----------: | :----------------
+Title         |  View filtered mood map
+Primary Actor | User
+Goal          | Display all the mood from the filtered list
+Trigger       | Click on the location button on top right of the home page
+Precondition  | User want to see own filtered mood history list/following list/from 5km of the current location in map form
+Postcondition | Display change to map showing filtered mood list
+Basic Flow    | <ol><li>User clicks the location button on main view, a map will show with the current filtered list </li>  <li>a filtered list could be a. my filtered history, b.my filtered following list </li> <li>c.from within 5km of user’s location, this list contains user that is neither a follower or a followee of the user.(nearby) </li> <li> User will see those moods in pin form</li> <li> The user will have to click on the pin to see the detail information of the selected mood </li>  <li> To change the view,user could click the filter button on top right corner in the map view.</li> <li>A dialog will show to ask if the user want to see his/her own filtered list or a nearby list</li> <li>User can click on the home button (in house shape, on top of the page) if the user want to go back to home page and change filter option.</li></ol>
+Exceptions    | <ul><li></li></ul>
+Related Use Cases | UC 04.01& UC 01.05
+Related User Stories | US 06.01.01& US 06.02.01 &US 06.03.01& US 06.04.01
+Test Cases | 
+
+
+
+### UC 07.01
+Item          | Description
+:-----------: | :----------------
+Title         |   Offline
+Primary Actor | Admin
+Goal          | Save the data of the current user in local memory and post the changes when the internet is connected
+Trigger       | Offline
+Precondition  | The content of the posts are the same with when the application is online
+Postcondition | User’s own posts has been edited and stored in the local database, will be posted automatically when the internet is connected.
+Basic Flow    | <ol><li>System stores the data in the local database</li><li>System allow the user to edit and delete their own posts</li><li>User edit the content of their posts</li><li>System stores the changed data in the database</li><li>User connect the application to the internet</li><li>System automatically post the changes</li></ol>
+Exceptions    | <ul><li>Text too long</li><li>Photo size too big</li></ul>
+Related Use Cases | UC 01.01 & UC 01.02 & UC 01.03 & UC 01.04 & UC 02.01 & UC 02.02 & UC 02.03
+Related User Stories | US 07.01.01
+Test Cases | 
