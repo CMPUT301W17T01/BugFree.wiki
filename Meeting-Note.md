@@ -44,7 +44,7 @@ Discussed and designed the UIs together again, and came up with an almost comple
    1. Only check own post
    2. follower and follow
    3. Filter Function
----
+
 
 Feb/15/2017
 ---------------
