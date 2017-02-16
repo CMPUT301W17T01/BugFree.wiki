@@ -44,6 +44,7 @@
 
 ###Map Activity
  - [ ] UC 06.02 View filtered mood map
+ - [ ] Click bubble to view the details(optional)
 
 ###Edit Activity
  - [ ] UC 06.01 Add location
