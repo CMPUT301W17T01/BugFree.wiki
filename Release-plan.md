@@ -15,21 +15,18 @@
 
 -----------------------------
 
+###Main Activity
+
 - [ ] 01.01 Add Mood Event
 - [ ] 01.02 Delete Mood Event
 - [ ] 01.03 Edit Mood Event
 - [ ] 01.04 View Mood Event
 - [ ] 01.05 View all mood history list
-
- --
-
-
-
-
-
 - [ ] 04.01 Filter Mood Event 
     
 ------------------------------
+
+###Friend Activity
 
 - [ ] 05.01 View another participant following permission.(Follower)
 - [ ] 05.02 View the followers list 
