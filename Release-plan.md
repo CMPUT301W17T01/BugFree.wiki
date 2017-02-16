@@ -29,12 +29,12 @@
 
 ###Drawer Activity
 - [ ] Filter
-  - [ ] - UC 04.01 Filter Mood Event 
+   - [ ] UC 04.01 Filter Mood Event 
 
 - [ ] Friends
-  - [ ] UC 05.01 View another participant following permission.(Follower)
-  - [ ] UC 05.02 View the followers list 
-  - [ ] UC 05.03 View the follow list
+   - [ ] UC 05.01 View another participant following permission.(Follower)
+   - [ ] UC 05.02 View the followers list 
+   - [ ] UC 05.03 View the follow list
 - [ ] UC 03.03 log out
 
 ------------------------------
