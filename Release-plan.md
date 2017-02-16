@@ -1,7 +1,6 @@
 # Release plan
 
 # Catalogue 
-### Release Plan
 
 <ul><li> 01.01 Add Mood Event</li>
 <li>01.02 Delete Mood Event</li>
