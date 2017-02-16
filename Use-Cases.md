@@ -298,7 +298,7 @@ Trigger       | Click on the location button on top right of the home page
 Precondition  | User want to see own filtered mood history list/following list/from 5km of the current location in map form
 Postcondition | Display change to map showing filtered mood list
 Basic Flow    | <ol><li>User clicks the location button on main view, a map will show with the current filtered list </li>  <li>a filtered list could be a. my filtered history, b.my filtered following list </li> <li>c.from within 5km of user’s location, this list contains user that is neither a follower or a followee of the user.(nearby) </li> <li> User will see those moods in pin form</li> <li> The user will have to click on the pin to see the detail information of the selected mood </li>  <li> To change the view,user could click the filter button on top right corner in the map view.</li> <li>A dialog will show to ask if the user want to see his/her own filtered list or a nearby list</li> <li>User can click on the home button (in house shape, on top of the page) if the user want to go back to home page and change filter option.</li></ol>
-Exceptions    | <ul><li></li></ul>
+Exceptions    | <ul></ul>
 Related Use Cases | UC 04.01& UC 01.05
 Related User Stories | US 06.01.01& US 06.02.01 &US 06.03.01& US 06.04.01
 Test Cases | 
