@@ -208,6 +208,21 @@ Related Use Cases |
 Related User Stories | US 03.01.01
 Test Cases | 
 
+### UC 03.03
+Item          | Description
+:-----------: | :----------------
+Title         |   Log out 
+Primary Actor | User
+Goal          | Log out the user’s account
+Trigger       | Click the Logout button in DrawLayout 
+Precondition  | User already log in the application
+Postcondition | User log out,  appear log in  interface
+Basic Flow    | <ol><li>User draw the drawerlayout from Home interface</li><li>System shows the drawer</li><li>User clicks Log out</li><li>System shows log in interface</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | UC 03.02
+Related User Stories | US 03.01.01
+Test Cases | 
+
 
 ### UC 04.01
 Item          | Description
