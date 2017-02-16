@@ -11,7 +11,7 @@
 <li>02.02 Add photo</li> 
 <li>02.03 Add social situation</li> </ul>
 -----------------------------
- <ul><li>03.01 Sign up</li>
+<ul><li>03.01 Sign up</li>
 <li>03.02 Sign in</li></ul>
 -----------------------------
 <ul><li>04.01 Filter Mood Event</li></ul>     
@@ -20,10 +20,11 @@
 <li>05.02 View the followers list</li> 
 <li>05.03 View the follow list</li> </ul>
 ------------------------------
- <ul><li>06.01 Add location</li>
+<ul><li>06.01 Add location</li>
 <li>06.02 View filtered mood map</li></ul>
 ------------------------------
 <ul><li>07.01 Offline</li></ul>
+------------------------------
 
 
 ### UC 01.01
