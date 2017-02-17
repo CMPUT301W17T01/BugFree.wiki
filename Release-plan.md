@@ -55,6 +55,7 @@
    - [ ] (UC 06.04) User can view mood within 5km in map
    - [ ] Users are available to click bubble to view the details(optional)
    - [ ] For the latter US that will prbobaly be added by professor later.
+
 ###Mar/24
  - [ ] Finish the Edit Activity
    - [ ] (UC 06.01) Add location
