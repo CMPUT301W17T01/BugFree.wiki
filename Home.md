@@ -1,7 +1,7 @@
 Welcome to the Bugfree wiki!
 
 * Requirements Specification
-    - [Use Cases](https://github.com/CMPUT301W17T01/BugFree/wiki/Use-Cases)
+    - [User Cases](https://github.com/CMPUT301W17T01/BugFree/wiki/User-Cases)
     - [Test Cases](https://github.com/CMPUT301W17T01/BugFree/wiki/Test-Cases)
 * [User Interface and Storyboard](https://github.com/CMPUT301W17T01/BugFree/wiki/User-Interface-and-Storyboard)
 
