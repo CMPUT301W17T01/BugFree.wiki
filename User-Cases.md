@@ -322,6 +322,77 @@ Related Use Cases |
 Related User Stories | US 04.02.01 & US 04.03.01 & US 04.04.01 & US 05.01.01
 Test Cases    | 
 
+
+
+### UC 05.04
+Item          | Description
+:-----------: | :----------------
+Title         |   View All My Mood Following List
+Primary Actor | User
+Goal          | View all my mood following list.
+Trigger       | Select the “Display all” checkbox in “Following” option of title bar.
+Precondition  | User wants to view all my mood following list.
+Postcondition | My mood following list will be displayed in the home page.
+Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Following” option in title bar.</li><li>Select “Display all” checkbox.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood following list, sorted by date and time, in reverse chronological order (most recent coming first).</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | UC 05.05 & UC 05.06 & UC 05.07
+Related User Stories | US 05.03.01
+Test Cases    | 
+
+
+### UC 05.05
+Item          | Description
+:-----------: | :----------------
+Title         |   Filter My Mood Following List (occurred in the most recent week)
+Primary Actor | User
+Goal          | Filter my mood following list to show only mood events that occurred in the most recent week.
+Trigger       | Select the “The most recent week” option in “Following” option of title bar.
+Precondition  | User wants to view the mood following list occurred in the recent week.
+Postcondition | My mood following list which occurred in the most recent week will be displayed.
+Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Following” option in title bar.</li><li>Select “The most recent week” checkbox.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood following list which occurred in the most recent week.</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | UC 05.04 & UC 05.06 & UC 05.07
+Related User Stories | US 05.04.01
+Test Cases    | 
+
+
+
+
+
+### UC 05.06
+Item          | Description
+:-----------: | :----------------
+Title         |   Filter My Mood Following List (with a particular emotional state)
+Primary Actor | User
+Goal          | Filter my mood following list to show only mood events with a particular emotional state.
+Trigger       | Select a particular emotional state from “Emotional State” drop-down menu  in “Following” option of title bar.
+Precondition  | User wants to view the mood following list with a particular emotional state.
+Postcondition | My mood following list with a particular emotional state will be displayed.
+Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Following” option in title bar.</li><li>Select a particular emotional state from “Emotional State” drop-down menu.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood following list with a particular emotional state.</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | UC 05.04 & UC 05.05 & UC 05.07
+Related User Stories | US 05.05.01
+Test Cases    | 
+
+
+
+
+### UC 05.07
+Item          | Description
+:-----------: | :----------------
+Title         |   Filter My Mood Following List (whose reason text contains a given word)
+Primary Actor | User
+Goal          | Filter my mood following list to show only mood events whose reason text contains a given word.
+Trigger       | Enter a word in “Reason” input box in “Following” option of title bar.
+Precondition  | User wants to view the mood following list whose reason text contains a given word.
+Postcondition | My mood following list whose reason text contains a given word will be displayed.
+Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Following” option in title bar.</li><li>Enter a word in “Reason” input box.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood following list whose reason text contains a given word.</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | UC 05.04 & UA 05.05 & UC 05.06
+Related User Stories | US 05.06.01
+Test Cases    | 
+
+
 ### UC 06.01
 Item          | Description
 :-----------: | :----------------
