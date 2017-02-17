@@ -27,9 +27,12 @@
 <li>05.07 Filter My Mood Following List (whose reason text contains a given word)</li> </ul>
 ------------------------------
 <ul><li>06.01 Add location</li>
-<li>06.02 View filtered mood map</li></ul>
+<li>06.02 View my filtered mood map</li>
+<li>06.03 View filtered following list mood map</li>
+<li>06.04 View mood within 5km</li></ul>
 ------------------------------
 <ul><li>07.01 Offline</li></ul>
+--------------------------------
 
 
 ### UC 01.01
