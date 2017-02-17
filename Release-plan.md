@@ -64,10 +64,10 @@
 
 ###Mar/24
  - [ ] Finish the Edit Activity
-   - [ ] (UC 06.01) Add location
-   - [ ] For the latter US that will prbobaly be added by professor later.
+   - [ ] 1.(UC 06.01) Add location
+   - [ ] 2.For the latter US that will prbobaly be added by professor later.
  - [ ] Finish the Synchronization Activity
-   - [ ] (UC 07.01) Users are now available to store the data offline
+   - [ ] 1.(UC 07.01) Users are now available to store the data offline
 
 ###Mar/31
  - [ ] Finish the Project5'code base and done for bug checking
