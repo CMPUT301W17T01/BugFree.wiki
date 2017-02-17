@@ -6,10 +6,12 @@
 - [ ] Finish unit tests
 
 ##For Project Part 4:
-###Login Page
+###Mar/3
 
-- [ ] UC 03.01 Sign up
-- [ ] UC 03.02 Sign in
+ - [ ] Finish the Login Page
+    - 1[ ] UC 03.01 Sign up
+    - 2[ ] UC 03.02 Sign in
+ - [ ]
 
 -----------------------------
 
