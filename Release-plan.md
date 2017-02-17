@@ -1,14 +1,13 @@
 ##For Project Part 3:
 ###Feb/24
 =====================
-- [ ] Addressing Feedback
-- [ ] UML class diagram
-- [ ] Finish unit tests
-
+ - [ ] Addressing Feedback
+ - [ ] UML class diagram
+ - [ ] Finish unit tests
+ - [ ] Finish the program's brief structure
+-------------------------------------------------------
 ##For Project Part 4:
 ###Mar/03
- - [ ] Finish the interface design
- - [ ] Finish the program's brief structure
  - [ ] Finish the Login Page & Login Activity completely
     - [ ] 1. (UC 03.01) Sign up
     - [ ] 2. (UC 03.02) Sign in
@@ -17,11 +16,11 @@
     - [ ] 2. (UC 01.02) Delete Mood Event
     - [ ] 3. (UC 01.03) Edit Mood Event
     - [ ] 4. (UC 01.04) View Mood Event
-    - [ ] 5. UC 01.05 View all mood history list
+    - [ ] 5. (UC 01.05) View all mood history list
 
------------------------------
+----------------------------------------------------
 
-###Mar/03
+###Mar/10
 
 ###Edit Activity
 
@@ -29,7 +28,6 @@
 - [ ] UC 02.02 Add photo 
 - [ ] UC 02.03 Add social situation
 
------------------------------
 
 
 ------------------------------
