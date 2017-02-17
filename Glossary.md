@@ -63,4 +63,5 @@ Synchronization	| Apply local changes to online data.
 Sign Out	| Clear the current user information stored in the application.
 
 ### Reference
-For other words please refer to the CLIENT NEEDS AND SOFTWARE REQUIREMENTS, Glossary pdf posted by our client Dr. Ken Wong: https://eclass.srv.ualberta.ca/pluginfile.php/3369099/mod_resource/content/1/3%20Client%20Needs%20and%20Software%20Requirements%20-%20Glossary.pdf
+For other words please refer to the CLIENT NEEDS AND SOFTWARE REQUIREMENTS, Glossary pdf posted by our client [Dr. Ken Wong](https://eclass.srv.ualberta.ca/pluginfile.php/3369099/mod_resource/content/1/3%20Client%20Needs%20and%20Software%20Requirements%20-%20Glossary.pdf)
+
