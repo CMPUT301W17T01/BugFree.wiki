@@ -36,9 +36,9 @@
       - [ ] b. (UC 05.02) View the followers list 
       - [ ] c. (UC 05.03) View the follow list
       - [ ] d. (UC 03.03) log out
- - [ ] Finish the Project4 and done for bug checking
+ - [ ] Finish the Project4'code base and done for bug checking
  - [ ] Create the test cases for Project4
-
+ - [ ] Code Documentation(For each source code file,have a brief introductory comment describing its purpose)
 ----------------------------------------------------
 
 ###Mar/12: (One Day before Project4 due)
