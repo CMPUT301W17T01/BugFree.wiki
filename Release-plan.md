@@ -12,36 +12,31 @@
  - [ ] Finish the Login Page & Login Activity completely
     - [ ] 1. (UC 03.01) Sign up
     - [ ] 2. (UC 03.02) Sign in
- - [ ] Finish the Home Page & Main Activity completly
+ - [ ] Finish the Edit Activity, allow user to send new mood
+    - [ ] 1. (UC 02.01) Add textual explanation
+    - [ ] 2. (UC 02.02) Add photo 
+    - [ ] 3. (UC 02.03) Add social situation
+ - [ ] Create the Home Page & part of Main Activity should be done
     - [ ] 1. (UC 01.01) Add Mood Event
-    - [ ] 2. (UC 01.02) Delete Mood Event
-    - [ ] 3. (UC 01.03) Edit Mood Event
-    - [ ] 4. (UC 01.04) View Mood Event
-    - [ ] 5. (UC 01.05) View all mood history list
+    - [ ] 2. (UC 01.04) View Mood Event
+    - [ ] 3. (UC 01.05) View all mood history list
 
 ----------------------------------------------------
 
 ###Mar/10
 
-###Edit Activity
+ - [ ] Finish the Home page & Main Activity
+    - [ ] 1. (UC 01.02) Users are available to Delete Mood Events
+    - [ ] 2. (UC 01.03) Users are available to Edit Mood Events
 
-- [ ] UC 02.01 Add textual explanation
-- [ ] UC 02.02 Add photo 
-- [ ] UC 02.03 Add social situation
-
-
-
-------------------------------
-
-###Drawer Activity
-- [ ] Filter
-   - [ ] UC 04.01 Filter Mood Event 
-
-- [ ] Friends
-   - [ ] UC 05.01 View another participant following permission.(Follower)
-   - [ ] UC 05.02 View the followers list 
-   - [ ] UC 05.03 View the follow list
-- [ ] UC 03.03 log out
+ - [ ] Finish the Drawer Activity
+    - [ ] 1. Filter
+      - [ ] a. (UC 04.01) Filter Mood Event 
+    - [ ] 2. Friends
+      - [ ] a. (UC 05.01) View another participant following permission.(Follower)
+      - [ ] b. (UC 05.02) View the followers list 
+      - [ ] c. (UC 05.03) View the follow list
+      - [ ] d. (UC 03.03) log out
 
 ------------------------------
 ##For Project Part 5: 
