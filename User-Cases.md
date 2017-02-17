@@ -206,19 +206,70 @@ Related User Stories | US 03.01.01
 Test Cases | 
 
 
+
 ### UC 04.01
 Item          | Description
 :-----------: | :----------------
-Title         |   Filter  Mood Event
+Title         |   View All My Mood History List
 Primary Actor | User
-Goal          | Filter the mood history event in new order.
-Trigger       | Click the filter button in main page
-Precondition  | User wants to filter the mood history list in a new order.
-Postcondition | The mood history will be filtered in a new order.
-Basic Flow    | <ol><li>Clicked the filter button</li><li>Choose from two options: 1. My History List; 2. Following List.</li><li>Display the list of the most recent mood events, sorted by date and time, in reverse chronological order (most recent coming first).</li><li>Choose from three options(checkbox):  1. Show Latest Moods; 2. Show Moods with particular emotional state; 3. Show Moods whose reason contains a given word.</li><li>Page refresh and show the mood list after filtering.</li></ol>
+Goal          | View all my mood history list.
+Trigger       | Select the “Display all” checkbox in “Myself” option of title bar.
+Precondition  | User wants to view all my mood history list.
+Postcondition | My mood history list will be displayed in the home page.
+Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Myself” option in title bar.</li><li>Select “Display all” checkbox.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood history list, sorted by date and time, in reverse chronological order (most recent coming first).</li></ol>
 Exceptions    | <ul></ul>
-Related Use Cases | 
-Related User Stories | US 04.02.01 & US 04.03.01 & US 04.04.01 &US 05.03.01 & US 05.04.01 & US 05.05.01 & US 05.06.01
+Related Use Cases | UC 04.02 & UC 04.03 & UC 04.04
+Related User Stories | US 04.01.01
+Test Cases    | 
+
+
+### UC 04.02
+Item          | Description
+:-----------: | :----------------
+Title         |   Filter My Mood History List (occurred in the most recent week)
+Primary Actor | User
+Goal          | Filter my mood history list to show only mood events that occurred in the most recent week.
+Trigger       | Select the “The most recent week” option in “Myself” option of title bar.
+Precondition  | User wants to view the mood history list occurred in the recent week.
+Postcondition | My mood history list which occurred in the most recent week will be displayed.
+Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Myself” option in title bar.</li><li>Select “The most recent week” checkbox.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood history list which occurred in the most recent week.</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | UC 04.01 & UC 04.03 & UC 04.04
+Related User Stories | US 04.02.01
+Test Cases    | 
+
+
+
+
+
+### UC 04.03
+Item          | Description
+:-----------: | :----------------
+Title         |   Filter My Mood History List (with a particular emotional state)
+Primary Actor | User
+Goal          | Filter my mood history list to show only mood events with a particular emotional state.
+Trigger       | Select a particular emotional state from “Emotional State” drop-down menu  in “Myself” option of title bar.
+Precondition  | User wants to view the mood history list with a particular emotional state.
+Postcondition | My mood history list with a particular emotional state will be displayed.
+Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Myself” option in title bar.</li><li>Select a particular emotional state from “Emotional State” drop-down menu.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood history list with a particular emotional state.</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | UC 04.01 & UC 04.02 & UC 04.04
+Related User Stories | US 04.03.01
+Test Cases    | 
+
+### UC 04.04
+Item          | Description
+:-----------: | :----------------
+Title         |   Filter My Mood History List (whose reason text contains a given word)
+Primary Actor | User
+Goal          | Filter my mood history list to show only mood events whose reason text contains a given word.
+Trigger       | Enter a word in “Reason” input box in “Myself” option of title bar.
+Precondition  | User wants to view the mood history list whose reason text contains a given word.
+Postcondition | My mood history list whose reason text contains a given word will be displayed.
+Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Myself” option in title bar.</li><li>Enter a word in “Reason” input box.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood history list whose reason text contains a given word.</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | UC 04.01 & UC 04.02 & UC 04.03
+Related User Stories | US 04.04.01
 Test Cases    | 
 
 
