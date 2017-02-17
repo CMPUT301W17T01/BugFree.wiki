@@ -1,4 +1,3 @@
-# Glossary
 ### Roles and Basic Functions
 Item          | Definition
 :-----------: | :----------------
