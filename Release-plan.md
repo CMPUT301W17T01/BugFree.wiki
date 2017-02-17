@@ -9,8 +9,8 @@
 ###Mar/3
 
  - [ ] Finish the Login Page
-    - 1[ ] UC 03.01 Sign up
-    - 2[ ] UC 03.02 Sign in
+    -1[ ] UC 03.01 Sign up
+    -2[ ] UC 03.02 Sign in
  - [ ]
 
 -----------------------------
