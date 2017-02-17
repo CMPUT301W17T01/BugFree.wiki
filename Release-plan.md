@@ -1,7 +1,11 @@
-##For Project Part 4: 
+##For Project Part 3:
+###Feb/24
 =====================
+- [ ] Addressing Feedback
+- [ ] UML class diagram
+- [ ] Finish unit tests
 
-
+##For Project Part 4:
 ###Login Page
 
 - [ ] UC 03.01 Sign up
