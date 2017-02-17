@@ -35,3 +35,35 @@ Pin		| A button with a mood color which user can click on. Detailed mood event i
 Check Box	| When user clicks, the empty box will fill up and the corresponding function will be enabled.
 Dialogue	| A small area contains information or questions that appears on a User Interface
 Go to 		| A selected page will show.
+
+
+### Pages
+<ul><li></li></ul>
+Item          | Definition
+:-----------: | :----------------
+Page		| An view fills the entire screen of the device / emulator.
+Subpage	| Same page but different in some detail, can be reach by clicking the corresponding tab.
+Login Page	| A page which user can enter user name and password. User can jump to main page after clicking the sign in button when valid user name is provided. User can jump to sign up page when the link at bottom is clicked. The layout of it would be : <ul><li>A string: ”User name”</li><li>Edit text box for user to enter name</li><li>A string: ”Password”</li><li>Edit text box for user to enter password</li><li>A SIGN IN button</li><li>A link with “No account yet? Create one”</li></ul>
+Sign up page	| A page which user can create an account. The layout of it would be :<ul><li>A string: ”User name”</li><li>Edit text box for user to enter name</li><li>A string: ”Password”</li><li>Edit text box for user to enter password</li><li>A SIGN UP button</li></ul>
+
+Drawer	 | Occupied left half of main page. Will show when user draw from left edge in main page. The lay out is:<li>A string variable: ”user name”</li><li>Filter button<ul><li>click to go to filter page</li></ul></li><li>Friends button<ul><li>Go to Friend page</li></ul></li>
+Home page	| Also know as main activity. Layout is as follow:<li>There are three icons on top, corresponding subpage will show after click. From left to right:<ul><li>House shaped icon(home button)</li><li>Plus sign shaped icon(Add new friend page)</li><li>Globe shaped button(Map page)</li></ul></li><li>List view of card of current filtered list of mood events, click on the card will go to  edit page of that mood event, edit function is enabled when the mood event is created by current user, disabled when is not current user</li>
+Map page	| This page contains three tabs on top, tabs are similar to main page.  A map underneath it shows current filtered mood event list, each mood event is represented in pin form. A text box will show on top right corner of the map when a mood event is selected by click. 
+Add location page	| A map with a circle shape pin in middle of the page, confirm button at the bottom of the page. The location shown by pin will be stored into the mood event that user is creating.
+Create page / Edit page  | A page which contains two functions:<ul><li>User can create a new mood</li><li>User can edit the existing mood</li></ul>The layout of it would be : <ul><li>A string: ”Text Something(Reason)”</li><li>Edit text box for user to enter textual reason</li><li>A plus sign for user to add picture</li><li>A string: “Mood State”</li><li>Drop-down box for user to choose mood state</li><li>A string: “Social Situation”</li><li>Drop-down box for user to choose social situation</li><li>A string: “Date”</li><li>Edit text box for user to enter date</li><li>A string: “Location”</li><li>A button which can jump to Map</li></ul>
+Friend page	| A page contains three subpages, which shows the follower list, the following list and other participants’ permission respectively. The layout of it would be :<ul><li>Follower: A list of followers</li><li>Following: A list of following</li><li>Notification: <ul><li>A list of pending follow permissions</li><li>A button “Accept”</li><li>A button “Decline”</li></ul></li></ul>
+
+### Function and Activities
+Item          | Definition
+:-----------: | :----------------
+Filter Function 	| Change the composition of a list depend on the attribute of the object. Attribute would be mood type, date etc.
+List		| A collection of similar object.
+List View	| Shows each object of the current list in the order it is stored/filtered.
+Add friend	| Add user to friend list, 
+Follows	| A kind of relation between users.
+Being followed	|  A kind of relation between users.
+Synchronization	| Apply local changes to online data.
+Sign Out	| Clear the current user information stored in the application.
+
+### Reference
+For other words please refer to the CLIENT NEEDS AND SOFTWARE REQUIREMENTS, Glossary pdf posted by our client Dr. Ken Wong: https://eclass.srv.ualberta.ca/pluginfile.php/3369099/mod_resource/content/1/3%20Client%20Needs%20and%20Software%20Requirements%20-%20Glossary.pdf
