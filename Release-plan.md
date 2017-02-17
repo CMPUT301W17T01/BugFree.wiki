@@ -59,6 +59,7 @@
    - [ ] For the latter US that will prbobaly be added by professor later.
  - [ ] Finish the Synchronization Activity
    - [ ] (UC 07.01) Users are now available to store the data offline
+
 ###Mar/31
  - [ ] Finish the Project5'code base and done for bug checking
  - [ ] Create the test cases for Project5
