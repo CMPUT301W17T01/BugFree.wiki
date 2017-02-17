@@ -31,7 +31,7 @@
     - [ ] 1. Filter
       - [ ] a. (UC 04.01) Filter Mood Event 
     - [ ] 2. Friends
-      - [ ] a. (UC 05.01) View another participant following permission.(Follower)
+      - [ ] ..*a. (UC 05.01) View another participant following permission.(Follower)
       - [ ] b. (UC 05.02) View the followers list 
       - [ ] c. (UC 05.03) View the follow list
       - [ ] d. (UC 03.03) log out
