@@ -13,7 +13,7 @@
  - [ ] Finish the Login Page & Login Activity completely
     - [ ] 1. (UC 03.01) Sign up
     - [ ] 2. (UC 03.02) Sign in
- - [ ] Finish the Edit Activity, allow user to send new mood
+ - [ ] Finish the mainly part of Edit Activity except the location, allow user to send new mood
     - [ ] 1. (UC 02.01) Add textual explanation
     - [ ] 2. (UC 02.02) Add photo 
     - [ ] 3. (UC 02.03) Add social situation
@@ -31,29 +31,36 @@
     - [ ] 1. Filter
       - [ ] a. (UC 04.01) Filter Mood Event 
     - [ ] 2. Friends
-      - [ ] -*a. (UC 05.01) View another participant following permission.(Follower)
+      - [ ] a. (UC 05.01) View another participant following permission.(Follower)
       - [ ] b. (UC 05.02) View the followers list 
       - [ ] c. (UC 05.03) View the follow list
       - [ ] d. (UC 03.03) log out
  - [ ] Finish the Project4'code base and done for bug checking
  - [ ] Create the test cases for Project4
- - [ ] Code Documentation(For each source code file,have a brief introductory comment describing its purpose)
+ - [ ] Finish Code Documentation(For each source code file,have a brief introductory comment describing its purpose)
 
 ----------------------------------------------------
 ###Mar/12: (One Day before Project4 due)
- - [ ] updated UML class diagram
- - [ ] updated release plan for Project5
+ - [ ] update UML class diagram
+ - [ ] update release plan for Project5
 
 
 ====================
 ##For Project Part 5: 
 
-###Map Activity
- - [ ] UC 06.02 View filtered mood map
- - [ ] Click bubble to view the details(optional)
-
-###Edit Activity
- - [ ] UC 06.01 Add location
-
-###Synchronization Activity
- - [ ] UC 07.01 Offline
+###Mar/17
+ - [ ]Finish the Map Activity
+   - [ ] (UC 06.02) Users are available to view filtered mood map
+   - [ ] Users are available to click bubble to view the details(optional)
+   - [ ] For the latter US that will prbobaly be added by professor later.
+###Mar/24
+ - [ ]Finish the Edit Activity
+   - [ ] (UC 06.01) Add location
+   - [ ] For the latter US that will prbobaly be added by professor later.
+ - [ ] Finish the Synchronization Activity
+   - [ ] (UC 07.01) Users are now available to store the data offline
+###Mar/31
+ - [ ] Finish the Project5'code base and done for bug checking
+ - [ ] Create the test cases for Project5
+ - [ ] FinishCode Documentation(For each source code file,have a brief introductory comment describing its purpose)
+ - [ ] Finish Video Demo
