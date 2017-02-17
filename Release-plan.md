@@ -22,9 +22,7 @@
     - [ ] 3. (UC 01.05) View all mood history list
 
 ----------------------------------------------------
-
 ###Mar/10
-
  - [ ] Finish the Home page & Main Activity
     - [ ] 1. (UC 01.02) Users are available to Delete Mood Events
     - [ ] 2. (UC 01.03) Users are available to Edit Mood Events
@@ -39,8 +37,8 @@
  - [ ] Finish the Project4'code base and done for bug checking
  - [ ] Create the test cases for Project4
  - [ ] Code Documentation(For each source code file,have a brief introductory comment describing its purpose)
-----------------------------------------------------
 
+----------------------------------------------------
 ###Mar/12: (One Day before Project4 due)
  - [ ] updated UML class diagram
  - [ ] updated release plan for Project5
