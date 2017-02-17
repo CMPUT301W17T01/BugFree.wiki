@@ -6,14 +6,22 @@
 - [ ] Finish unit tests
 
 ##For Project Part 4:
-###Mar/3
-
- - [ ] Finish the Login Page
-    -1[ ] UC 03.01 Sign up
-    -2[ ] UC 03.02 Sign in
- - [ ]
+###Mar/03
+ - [ ] Finish the interface design
+ - [ ] Finish the program's brief structure
+ - [ ] Finish the Login Page & Login Activity completely
+    - [ ] - 1 UC 03.01 Sign up
+    - [ ] - 2 UC 03.02 Sign in
+ - [ ] Finish the Home Page & Main Activity completly
+   - [ ] - 1 UC 01.01 Add Mood Event
+   - [ ] - 2 UC 01.02 Delete Mood Event
+   - [ ] - 3 UC 01.03 Edit Mood Event
+   - [ ] - 4 UC 01.04 View Mood Event
+- [ ] UC 01.05 View all mood history list
 
 -----------------------------
+
+###Mar/03
 
 ###Edit Activity
 
@@ -23,13 +31,6 @@
 
 -----------------------------
 
-###Main Activity
-
-- [ ] UC 01.01 Add Mood Event
-- [ ] UC 01.02 Delete Mood Event
-- [ ] UC 01.03 Edit Mood Event
-- [ ] UC 01.04 View Mood Event
-- [ ] UC 01.05 View all mood history list
 
 ------------------------------
 
