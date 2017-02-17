@@ -38,7 +38,6 @@ Go to 		| A selected page will show.
 
 
 ### Pages
-<ul><li></li></ul>
 Item          | Definition
 :-----------: | :----------------
 Page		| An view fills the entire screen of the device / emulator.
