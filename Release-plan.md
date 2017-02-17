@@ -40,7 +40,7 @@
       - [ ] e. (UC 05.05) Filter My Mood Following List (occurred in the most recent week)
       - [ ] f. (UC 05.06) Filter My Mood Following List (with a particular emotional state)
       - [ ] g. (UC 05.07) Filter My Mood Following List (whose reason text contains a given word)
- - [ ] 1. (UC 03.03) log out
+ - [ ] (UC 03.03) allow user to log out his/her account
  - [ ] Finish the Project4'code base and done for bug checking
  - [ ] Create the test cases for Project4
  - [ ] Finish Code Documentation(For each source code file,have a brief introductory comment describing its purpose)
