@@ -22,7 +22,9 @@
 <li>05.03 View the follow list</li> </ul>
 ------------------------------
 <ul><li>06.01 Add location</li>
-<li>06.02 View filtered mood map</li></ul>
+<li>06.02 View filtered mood map</li>
+<li>06.03 View filtered following list mood map</li>
+<li>06.04 View mood within 5km </li></ul>
 ------------------------------
 <ul><li>07.01 Offline</li></ul>
 ------------------------------
@@ -309,19 +311,47 @@ Test Cases    |
 ### UC 06.02
 Item          | Description
 :-----------: | :----------------
-Title         |  View filtered mood map
+Title         |  View my filtered mood map
 Primary Actor | User
-Goal          | Display all the mood from the filtered list
-Trigger       | Click on the location button on top right of the home page
-Precondition  | User want to see own filtered mood history list/following list/from 5km of the current location in map form
-Postcondition | Display change to map showing filtered mood list
-Basic Flow    | <ol><li>User clicks the location button on main view, a map will show with the current filtered list </li>  <li>a filtered list could be a. my filtered history, b.my filtered following list </li> <li>c.from within 5km of user’s location, this list contains user that is neither a follower or a followee of the user.(nearby) </li> <li> User will see those moods in pin form</li> <li> The user will have to click on the pin to see the detail information of the selected mood </li>  <li> To change the view,user could click the filter button on top right corner in the map view.</li> <li>A dialog will show to ask if the user want to see his/her own filtered list or a nearby list</li> <li>User can click on the home button (in house shape, on top of the page) if the user want to go back to home page and change filter option.</li></ol>
+Goal          | Display all the my filtered mood list in map
+Trigger       | Click on the map button on top right of the home page
+Precondition  | User want to see own filtered mood history list in map form
+Postcondition | Display change to map showing user’s own filtered history mood list
+Basic Flow    | <ol><li>User clicks the location button on main view, a map will show with the current filtered uer history mood list </li>  <li> User will see those moods in pin form</li> <li> User can click on the pin to see the detail information of the selected mood </li>  <li>User can click on the home button (in house shape, on top of the page) if the user want to go back to home page.</li></ol>
 Exceptions    | <ul></ul>
 Related Use Cases | UC 04.01& UC 01.05
-Related User Stories | US 06.01.01& US 06.02.01 &US 06.03.01& US 06.04.01
+Related User Stories | US 06.01.01& US 06.02.01 
 Test Cases | 
 
+### UC 06.03
+Item          | Description
+:-----------: | :----------------
+Title         |  View filtered following list mood map
+Primary Actor | User
+Goal          | Display all the mood from the filtered following list
+Trigger       | Click on the map button on top right of the home page
+Precondition  | User want to see following list in map form
+Postcondition | Display change to map showing filtered mood list
+Basic Flow    | <ol><li>User clicks the location button on main view, a map will show with the current filtered following mood list </li>  <li> User will see those moods in pin form</li> <li> The user will have to click on the pin to see the detail information of the selected mood </li>  <li>User can click on the home button (in house shape, on top of the page) if the user want to go back to home page.</li></ol>
+Exceptions    | <ul><li></li></ul>
+Related Use Cases | UC 04.01& UC 01.05
+Related User Stories | US 06.01.01& US 06.03.01
+Test Cases | 
 
+### UC 06.04
+Item          | Description
+:-----------: | :----------------
+Title         |  View mood within 5km 
+Primary Actor | User
+Goal          | Display mood from all the participants occurred within 5 km of current location in map form
+Trigger       | Click on the filter button on top right of the map page
+Precondition  | User want to see moods by all the participants from 5km of the current location in map form
+Postcondition | Display change to map showing mood from all the participants from 5km of the current location in map form
+Basic Flow    | <ol><li>User clicks the filter button on map view, a map will show moods created by all participants within 5 km </li>  <li> User will see those moods in pin form</li> <li> The user will have to click on the pin to see the detail information of the selected mood </li>  <li>User can click on the home button (in house shape, on top of the page) if the user want to go back to home pag.</li></ol>
+Exceptions    | <ul></ul>
+Related Use Cases | UC 04.01& UC 01.05
+Related User Stories | US 06.01.01& US 06.04.01
+Test Cases | 
 
 ### UC 07.01
 Item          | Description
