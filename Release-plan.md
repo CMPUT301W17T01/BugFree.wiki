@@ -20,7 +20,6 @@
  - [ ] Create the Home Page & part of Main Activity should be done
     - [ ] 1. (UC 01.01) Add Mood Event
     - [ ] 2. (UC 01.04) View Mood Event
-    - [ ] 3. (UC 01.05) View all mood history list
 
 ----------------------------------------------------
 ###Mar/10
@@ -29,12 +28,19 @@
     - [ ] 2. (UC 01.03) Users are available to Edit Mood Events
  - [ ] Finish the Drawer Activity
     - [ ] 1. Filter
-      - [ ] a. (UC 04.01) Filter Mood Event 
+      - [ ] a. (UC 04.01) View All My Mood History List 
+      - [ ] b. (UC 04.02) Filter My Mood History List (occurred in the most recent week)
+      - [ ] c. (UC 04.03) Filter My Mood History List (with a particular emotional state)
+      - [ ] d. (UC 04.04) Filter My Mood History List (whose reason text contains a given word) 
     - [ ] 2. Friends
       - [ ] a. (UC 05.01) View another participant following permission.(Follower)
       - [ ] b. (UC 05.02) View the followers list 
       - [ ] c. (UC 05.03) View the follow list
-      - [ ] d. (UC 03.03) log out
+      - [ ] d. (UC 05.04) View All My Mood Following List
+      - [ ] e. (UC 05.05) Filter My Mood Following List (occurred in the most recent week)
+      - [ ] f. (UC 05.06) Filter My Mood Following List (with a particular emotional state)
+      - [ ] g. (UC 05.07) Filter My Mood Following List (whose reason text contains a given word)
+ - [ ] 1. (UC 03.03) log out
  - [ ] Finish the Project4'code base and done for bug checking
  - [ ] Create the test cases for Project4
  - [ ] Finish Code Documentation(For each source code file,have a brief introductory comment describing its purpose)
