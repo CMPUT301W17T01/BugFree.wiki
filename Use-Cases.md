@@ -333,7 +333,7 @@ Trigger       | Click on the map button on top right of the home page
 Precondition  | User want to see following list in map form
 Postcondition | Display change to map showing filtered mood list
 Basic Flow    | <ol><li>User clicks the location button on main view, a map will show with the current filtered following mood list </li>  <li> User will see those moods in pin form</li> <li> The user will have to click on the pin to see the detail information of the selected mood </li>  <li>User can click on the home button (in house shape, on top of the page) if the user want to go back to home page.</li></ol>
-Exceptions    | <ul><li></li></ul>
+Exceptions    | <ul></ul>
 Related Use Cases | UC 04.01& UC 01.05
 Related User Stories | US 06.01.01& US 06.03.01
 Test Cases | 
