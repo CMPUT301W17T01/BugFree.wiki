@@ -28,7 +28,6 @@
  - [ ] Finish the Home page & Main Activity
     - [ ] 1. (UC 01.02) Users are available to Delete Mood Events
     - [ ] 2. (UC 01.03) Users are available to Edit Mood Events
-
  - [ ] Finish the Drawer Activity
     - [ ] 1. Filter
       - [ ] a. (UC 04.01) Filter Mood Event 
@@ -37,6 +36,15 @@
       - [ ] b. (UC 05.02) View the followers list 
       - [ ] c. (UC 05.03) View the follow list
       - [ ] d. (UC 03.03) log out
+ - [ ] Finish the Project4 and done for bug checking
+ - [ ] Create the test cases for Project4
+
+----------------------------------------------------
+
+###Mar/12: (One Day before Project4 due)
+ - [ ] updated UML class diagram
+ - [ ] updated release plan for Project5
+
 
 ------------------------------
 ##For Project Part 5: 
