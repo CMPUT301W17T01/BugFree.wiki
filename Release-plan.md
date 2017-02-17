@@ -50,9 +50,9 @@
 
 ###Mar/17
  - [ ] Finish the Map Activity
-   - [ ] (UC 06.02) Users can view own filtered mood map
-   - [ ] (UC 06.03) Users can view filtered following list mood map
-   - [ ] (UC 06.04) User can view mood within 5km in map
+   - [ ]  (UC 06.02) Users can view own filtered mood map
+   - [ ]  (UC 06.03) Users can view filtered following list mood map
+   - [ ]  (UC 06.04) User can view mood within 5km in map
    - [ ] Users are available to click bubble to view the details(optional)
    - [ ] For the latter US that will prbobaly be added by professor later.
 
