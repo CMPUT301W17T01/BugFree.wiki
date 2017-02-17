@@ -4,30 +4,32 @@
 <ul><li> 01.01 Add Mood Event</li>
 <li>01.02 Delete Mood Event</li>
 <li>01.03 Edit Mood Event</li>
-<li>01.04 View Mood Event</li>
-<li>01.05 View all mood history list</li> </ul>
+<li>01.04 View Mood Event</li></ul>
  -----------------------------
 <ul><li>02.01 Add textual explanation</li>
 <li>02.02 Add photo</li> 
 <li>02.03 Add social situation</li> </ul>
 -----------------------------
-<ul><li>03.01 Sign up</li>
-<li>03.02 Sign in</li>
-<li>03.03 Log out</li></ul>
+ <ul><li>03.01 Sign up</li>
+<li>03.02 Sign in</li></ul>
 -----------------------------
-<ul><li>04.01 Filter Mood Event</li></ul>     
+<ul><li>04.01 View All My Mood History List</li>
+<li>04.02 Filter My Mood History List (occurred in the most recent week)</li> 
+<li>04.03 Filter My Mood History List (with a particular emotional state)</li> 
+<li>04.04 Filter My Mood History List (whose reason text contains a given word)</li> </ul>     
 ------------------------------
 <ul><li>05.01 View another participant following permission.(Follower)</li>
 <li>05.02 View the followers list</li> 
-<li>05.03 View the follow list</li> </ul>
+<li>05.03 View the follow list</li> 
+<li>05.04 View All My Mood Following List</li> 
+<li>05.05 Filter My Mood Following List (occurred in the most recent week)</li> 
+<li>05.06 Filter My Mood Following List (with a particular emotional state)</li> 
+<li>05.07 Filter My Mood Following List (whose reason text contains a given word)</li> </ul>
 ------------------------------
 <ul><li>06.01 Add location</li>
-<li>06.02 View filtered mood map</li>
-<li>06.03 View filtered following list mood map</li>
-<li>06.04 View mood within 5km </li></ul>
+<li>06.02 View filtered mood map</li></ul>
 ------------------------------
 <ul><li>07.01 Offline</li></ul>
-------------------------------
 
 
 ### UC 01.01
@@ -91,30 +93,6 @@ Exceptions    | <ul></ul>
 Related Use Cases | 
 Related User Stories | US 01.04.01
 Test Cases    | 
-
-
-
-
-
-
-
-### UC 01.05
-Item          | Description
-:-----------: | :----------------
-Title         |   View all mood history list
-Primary Actor | User
-Goal          | View all mood history list (include mine and followers)
-Trigger       | Click home button
-Precondition  | User want to see all mood history about list himself/herself and his/her follower(s)
-Postcondition | User see the all mood history list
-Basic Flow    | <ol><li>User clicked the home button in the main menu</li><li>System shows mood history list includes User and followers</li></ol>
-Exceptions    | <ul></ul>
-Related Use Cases | UC 01.01 & UC 01.02 & UC 01.03 & UC 01.04 & UC 04.01
-Related User Stories | US 01.02.01 & US 01.03.01 & US 01.05.01 & US 01.06.01 
-Test Cases | 
-
-
-
 
 
 
