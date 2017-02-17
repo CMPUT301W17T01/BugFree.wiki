@@ -4,7 +4,7 @@
  - [ ] Addressing Feedback
  - [ ] UML class diagram
  - [ ] Finish unit tests
- - [ ] Finish the program's brief structure(I.E finished UI, basic button, name important variables)
+ - [ ] Finish the program's brief structure(I.E finished UI, basic button, name important variables...)
 
 -------------------------------------------------------
 ##For Project Part 4:
