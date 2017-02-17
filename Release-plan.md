@@ -49,12 +49,12 @@
 ##For Project Part 5: 
 
 ###Mar/17
- - [ ]Finish the Map Activity
+ - [ ] Finish the Map Activity
    - [ ] (UC 06.02) Users are available to view filtered mood map
    - [ ] Users are available to click bubble to view the details(optional)
    - [ ] For the latter US that will prbobaly be added by professor later.
 ###Mar/24
- - [ ]Finish the Edit Activity
+ - [ ] Finish the Edit Activity
    - [ ] (UC 06.01) Add location
    - [ ] For the latter US that will prbobaly be added by professor later.
  - [ ] Finish the Synchronization Activity
