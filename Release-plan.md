@@ -1,12 +1,12 @@
 ##For Project Part 3:
 ###Feb/24
-=====================
+--------------------------
  - [ ] Addressing Feedback
  - [ ] UML class diagram
  - [ ] Finish unit tests
  - [ ] Finish the program's brief structure(I.E finished UI, basic button, name important variables...)
 
--------------------------------------------------------
+====================================
 ##For Project Part 4:
 ###Mar/03
  - [ ] Finish the Login Page & Login Activity completely
@@ -46,7 +46,7 @@
  - [ ] updated release plan for Project5
 
 
-------------------------------
+====================
 ##For Project Part 5: 
 
 ###Map Activity
