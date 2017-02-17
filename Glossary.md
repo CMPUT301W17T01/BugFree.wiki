@@ -57,8 +57,8 @@ Filter Function 	| Change the composition of a list depend on the attribute of t
 List		| A collection of similar object.
 List View	| Shows each object of the current list in the order it is stored/filtered.
 Add friend	| Add user to friend list, 
-Follows	| A kind of relation between users.
-Being followed	|  A kind of relation between users.
+Follows	| A kind of relation between users. Each user have a collection of this kind of relation stored in list format.
+Being followed	|  A kind of relation between users. Each user have a collection of this kind of relation stored in list format.
 Synchronization	| Apply local changes to online data.
 Sign Out	| Clear the current user information stored in the application.
 
