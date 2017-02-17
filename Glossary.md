@@ -22,9 +22,7 @@ Developer	| A person who is participating or has participated the creation and m
 Item          | Definition
 :-----------: | :----------------
 Use Case	| Description of a task that an user performs with the product to achieve a certain goal.
-User Story 	| A short, structured description of a product requirement that
-outlines who wants the requirement, what the requirement is, and
-why the requirement has value.
+User Story 	| A short, structured description of a product requirement that outlines who wants the requirement, what the requirement is, and why the requirement has value.
 Device / Emulator	| A place where this app runs, an device refers to an actual phone. Emulator refers to virtual phone environment created by Android Studio.
 Android Studio	| An software platform which developer writes and test code on.
 Card 		| An rectangle area show in main page. Each card refer to on mood event. The layout of a card would be : <li>User name on top</li><li>Edit button on top right corner</li><li>Picture in middle</li><li>Reason text underneath picture</li><li>Date underneath reason text</li>
