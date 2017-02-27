@@ -68,9 +68,13 @@ For other words please refer to the [CLIENT NEEDS AND SOFTWARE REQUIREMENTS, Glo
 ### Competitive products
 Here is a list of products available in market which has similar functions and purposes as this app.
 FaceBook:[https://www.facebook.com/](https://www.facebook.com/)
-Twitter:[https://twitter.com](https://twitter.com/)
+
+Twitter:[https://twitter.com/](https://twitter.com/)
+
 Pinterest:[https://www.pinterest.com/](https://www.pinterest.com/)
+
 Instagram:[https://www.instagram.com/](https://www.instagram.com/)
+
 Mooder:[https://www.mooder.com/](https://www.mooder.com/)
 
 
