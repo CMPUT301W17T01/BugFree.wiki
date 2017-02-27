@@ -17,4 +17,6 @@ Welcome to the Bugfree wiki!
 
 * [Installation](https://github.com/CMPUT301W17T01/BugFree/wiki/Installation)
 
+* [LICENSE](https://github.com/CMPUT301W17T01/BugFree/wiki/LICENSE)
+
 * [Contribution Code](https://github.com/CMPUT301W17T01/BugFree/wiki/Contribution-Code)
