@@ -63,7 +63,10 @@ Synchronization	| Apply local changes to online data.
 Sign Out	| Clear the current user information stored in the application.
 
 ### Reference
-For other words please refer to the [CLIENT NEEDS AND SOFTWARE REQUIREMENTS, Glossary pdf] (https://eclass.srv.ualberta.ca/pluginfile.php/3369099/mod_resource/content/1/3%20Client%20Needs%20and%20Software%20Requirements%20-%20Glossary.pdf) provided by our client Dr. Ken Wong
+For other words please refer to:
+1.[CLIENT NEEDS AND SOFTWARE REQUIREMENTS, Glossary pdf] (https://eclass.srv.ualberta.ca/pluginfile.php/3369099/mod_resource/content/1/3%20Client%20Needs%20and%20Software%20Requirements%20-%20Glossary.pdf) 
+2.[Software Processes and Agile Practices Glossary](https://eclass.srv.ualberta.ca/pluginfile.php/3369108/mod_resource/content/1/2%20Software%20Processes%20and%20Agile%20Practices%20-%20Glossary.pdf)
+provided by our client Dr. Ken Wong
 
 ### Competitive products
 Here is a list of products available in market which has similar functions and purposes as this app.
