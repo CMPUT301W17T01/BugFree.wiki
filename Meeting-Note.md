@@ -81,14 +81,12 @@ We have also started a prototype of StoryBoard.
 
 Feb/20/2017
 ---------------
-<ol>
 Assigned task to each person (UI skeleton):
 -Mengyang: add, edit, view friend activity
 -Xinlei: Home Screen(Main Activity)
 -Zhi:Signin, signup, user, moodEvent
 -Yipeng: Friend
 -Heyue: Filter, Map
-</ol>
 
 Feb/22/2017
 ---------------
