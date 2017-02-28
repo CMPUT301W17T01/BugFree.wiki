@@ -99,7 +99,9 @@ Feb/22/2017
 Feb/25/2017
 ---------------
 <ol>
-<li>UML finished, upload unit tests</li>
-<li>Xinlei:MoodEventList</li>
-<li>Zhi:UserList</li>
+<li>UML finished</li>
+<li>upload unit tests</li>
 </ol>
+Additional models:
+- Xinlei:MoodEventList
+- Zhi:UserList
