@@ -79,4 +79,21 @@ We decided to release the following function on project part 5:
 We have also started a prototype of StoryBoard.
 
 
+Feb/20/2017
+---------------
+Assigned task to each person (UI skeleton):
+Mengyang: add, edit, view friend activity
+Xinlei: Home Screen(Main Activity)
+Zhi:Signin, signup, user, moodEvent
+Yipeng: Friend
+Heyue: Filter, Map
 
+Feb/22/2017
+---------------
+UI skeleton finished, merged to github, initial thoughts about UML
+
+Feb/25/2017
+---------------
+UML finished, upload unit tests
+Xinlei:MoodEventList
+Zhi:UserList
