@@ -74,7 +74,7 @@ We decided to release the following function on project part 5:
 - Map Activity
 - Synchronization Activity
 
-(Refer to Release Plan)
+(Refer to [Release Plan](https://github.com/CMPUT301W17T01/BugFree/wiki/Release-plan))
 
 We have also started a prototype of StoryBoard.
 
