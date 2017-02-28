@@ -81,19 +81,27 @@ We have also started a prototype of StoryBoard.
 
 Feb/20/2017
 ---------------
-Assigned task to each person (UI skeleton):
-Mengyang: add, edit, view friend activity
-Xinlei: Home Screen(Main Activity)
-Zhi:Signin, signup, user, moodEvent
-Yipeng: Friend
-Heyue: Filter, Map
+<ol>
+<li>Assigned task to each person (UI skeleton):</li>
+<li>Mengyang: add, edit, view friend activity</li>
+<li>Xinlei: Home Screen(Main Activity)</li>
+<li>Zhi:Signin, signup, user, moodEvent</li>
+<li>Yipeng: Friend</li>
+<li>Heyue: Filter, Map</li>
+</ol>
 
 Feb/22/2017
 ---------------
-UI skeleton finished, merged to github, initial thoughts about UML
+<ol>
+<li>UI skeleton finished(code)</li>
+<li>merged to github<>
+<li>initial thoughts about UML</li>
+</ol>
 
 Feb/25/2017
 ---------------
-UML finished, upload unit tests
-Xinlei:MoodEventList
-Zhi:UserList
+<ol>
+<li>UML finished, upload unit tests</li>
+<li>Xinlei:MoodEventList</li>
+<li>Zhi:UserList</li>
+</ol>
