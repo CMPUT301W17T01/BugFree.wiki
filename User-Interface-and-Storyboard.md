@@ -4,6 +4,6 @@
 --
 
 #Mockup
-![](https://github.com/CMPUT301W17T01/BugFree/blob/master/doc/Mockup(Feb.28).png)
+![](https://github.com/CMPUT301W17T01/BugFree/blob/master/doc/Mock_Mar1.png)
 
 
