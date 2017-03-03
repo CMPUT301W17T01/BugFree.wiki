@@ -105,3 +105,13 @@ Feb/25/2017
 Additional models:
 - Xinlei:MoodEventList
 - Zhi:UserList
+
+Mar/2/2017 (With Shida)
+---------------
+1. What we have finished (see meting notes above)
+2. Try to start elastic search first because it is very timie consuming
+ server index,type id... user the unique index for our own team.
+3. Discussion about project 2 feedback (UC) and elastic search
+
+Mar/3/2017
+---------------
