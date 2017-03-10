@@ -10,16 +10,16 @@
 ====================================
 ##For Project Part 4:
 ###Mar/05
- - [ ] Finish the Login Page & Login Activity completely
-    - [ ] 1. (UC 03.01) Sign up
-    - [ ] 2. (UC 03.02) Sign in
+ - [X] Finish the Login Page & Login Activity completely
+    - [X] 1. (UC 03.01) Sign up
+    - [X] 2. (UC 03.02) Sign in
  - [ ] Finish the mainly part of Edit Activity except the location, allow user to send new mood
-    - [ ] 1. (UC 02.01) Add textual explanation
+    - [X] 1. (UC 02.01) Add textual explanation
     - [ ] 2. (UC 02.02) Add photo 
-    - [ ] 3. (UC 02.03) Add social situation
+    - [X] 3. (UC 02.03) Add social situation
  - [ ] Create the Home Page & part of Main Activity should be done
     - [ ] 1. (UC 01.01) Add Mood Event
-    - [ ] 2. (UC 01.04) View Mood Event
+    - [X] 2. (UC 01.04) View Mood Event
 
 ----------------------------------------------------
 ###Mar/10
@@ -33,17 +33,19 @@
       - [ ] c. (UC 04.03) Filter My Mood History List (with a particular emotional state)
       - [ ] d. (UC 04.04) Filter My Mood History List (whose reason text contains a given word) 
     - [ ] 2. Friends
-      - [ ] a. (UC 05.01) View another participant following permission.(Follower)
-      - [ ] b. (UC 05.02) View the followers list 
-      - [ ] c. (UC 05.03) View the follow list
-      - [ ] d. (UC 05.04) View All My Mood Following List
+      - [X] a. (UC 05.01) View another participant following permission.(Follower)
+      - [X] b. (UC 05.02) View the followers list 
+      - [X] c. (UC 05.03) View the follow list
+      - [X] d. (UC 05.04) View All My Mood Following List
       - [ ] e. (UC 05.05) Filter My Mood Following List (occurred in the most recent week)
       - [ ] f. (UC 05.06) Filter My Mood Following List (with a particular emotional state)
       - [ ] g. (UC 05.07) Filter My Mood Following List (whose reason text contains a given word)
- - [ ] allow users to log out their account (UC 03.03) 
+ - [X] allow users to log out their account (UC 03.03) 
  - [ ] Finish the Project4's code base and done for bug checking
  - [ ] Create the test cases for Project4
  - [ ] Finish Code Documentation(For each source code file,have a brief introductory comment describing its purpose)
+ - [X] Finish the Synchronization Activity
+   - [X] 1.(UC 07.01) Users are now available to store the data offline
 
 ----------------------------------------------------
 ###Mar/12: (One Day before Project4 due)
@@ -66,8 +68,6 @@
  - [ ] Finish the Edit Activity
    - [ ] 1.(UC 06.01) Add location
    - [ ] 2.For the latter US that will prbobaly be added by professor later.
- - [ ] Finish the Synchronization Activity
-   - [ ] 1.(UC 07.01) Users are now available to store the data offline
 
 ###Mar/31
  - [ ] Finish the Project5'code base and done for bug checking
