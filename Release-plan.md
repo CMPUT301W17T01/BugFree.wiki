@@ -13,33 +13,34 @@
  - [X] Finish the Login Page & Login Activity completely
     - [X] 1. (UC 03.01) Sign up
     - [X] 2. (UC 03.02) Sign in
- - [ ] Finish the mainly part of Edit Activity except the location, allow user to send new mood
-    - [X] 1. (UC 02.01) Add textual explanation
-    - [ ] 2. (UC 02.02) Add photo 
+ - [x] Finish the mainly part of Edit Activity except the location, allow user to send new mood
+    - [X] 1. (UC 02.01) Add trigger reason
+    - [x] 2. selet time or use current time
+    
     - [X] 3. (UC 02.03) Add social situation
- - [ ] Create the Home Page & part of Main Activity should be done
-    - [ ] 1. (UC 01.01) Add Mood Event
+ - [x] Create the Home Page & part of Main Activity should be done
+    - [X] 1. (UC 01.01) Add Mood Event
     - [X] 2. (UC 01.04) View Mood Event
 
 ----------------------------------------------------
 ###Mar/10
- - [ ] Finish the Home page & Main Activity
-    - [ ] 1. (UC 01.02) Users are available to Delete Mood Events
+ - [X] Finish the Home page & Main Activity
+    - [X] 1. (UC 01.02) Users are available to Delete Mood Events
     - [ ] 2. (UC 01.03) Users are available to Edit Mood Events
- - [ ] Finish the Drawer Activity
-    - [ ] 1. Filter
-      - [ ] a. (UC 04.01) View All My Mood History List 
-      - [ ] b. (UC 04.02) Filter My Mood History List (occurred in the most recent week)
-      - [ ] c. (UC 04.03) Filter My Mood History List (with a particular emotional state)
-      - [ ] d. (UC 04.04) Filter My Mood History List (whose reason text contains a given word) 
-    - [ ] 2. Friends
+ - [X] Finish the Drawer Activity
+    - [X] 1. Filter
+      - [X] a. (UC 04.01) View All My Mood History List 
+      - [X] b. (UC 04.02) Filter My Mood History List (occurred in the most recent week)
+      - [X] c. (UC 04.03) Filter My Mood History List (with a particular emotional state)
+      - [X] d. (UC 04.04) Filter My Mood History List (whose reason text contains a given word) 
+    - [X] 2. Friends
       - [X] a. (UC 05.01) View another participant following permission.(Follower)
       - [X] b. (UC 05.02) View the followers list 
       - [X] c. (UC 05.03) View the follow list
       - [X] d. (UC 05.04) View All My Mood Following List
-      - [ ] e. (UC 05.05) Filter My Mood Following List (occurred in the most recent week)
-      - [ ] f. (UC 05.06) Filter My Mood Following List (with a particular emotional state)
-      - [ ] g. (UC 05.07) Filter My Mood Following List (whose reason text contains a given word)
+      - [X] e. (UC 05.05) Filter My Mood Following List (occurred in the most recent week)
+      - [X] f. (UC 05.06) Filter My Mood Following List (with a particular emotional state)
+      - [X] g. (UC 05.07) Filter My Mood Following List (whose reason text contains a given word)
  - [X] allow users to log out their account (UC 03.03) 
  - [ ] Finish the Project4's code base and done for bug checking
  - [ ] Create the test cases for Project4
@@ -63,7 +64,8 @@
    - [ ] 3.(UC 06.04) User can view mood within 5km in map
    - [ ] 4.Users are available to click bubble to view the details(optional)
    - [ ] 5.For the latter US that will prbobaly be added by professor later.
-
+ -[ ] Finish the CreateEdit Activity
+  - [ ] (UC 02.02) Allow users to add photo 
 ###Mar/24
  - [ ] Finish the Edit Activity
    - [ ] 1.(UC 06.01) Add location
