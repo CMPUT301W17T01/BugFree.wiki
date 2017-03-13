@@ -26,7 +26,7 @@
 ###Mar/10
  - [X] Finish the Home page & Main Activity
     - [X] 1. (UC 01.02) Users are available to Delete Mood Events
-    - [ ] 2. (UC 01.03) Users are available to Edit Mood Events
+    - [X] 2. (UC 01.03) Users are available to Edit Mood Events
  - [X] Finish the Drawer Activity
     - [X] 1. Filter
       - [X] a. (UC 04.01) View All My Mood History List 
@@ -42,16 +42,13 @@
       - [X] f. (UC 05.06) Filter My Mood Following List (with a particular emotional state)
       - [X] g. (UC 05.07) Filter My Mood Following List (whose reason text contains a given word)
  - [X] allow users to log out their account (UC 03.03) 
- - [ ] Finish the Project4's code base and done for bug checking
- - [ ] Create the test cases for Project4
- - [ ] Finish Code Documentation(For each source code file,have a brief introductory comment describing its purpose)
- - [X] Finish the Synchronization Activity
-   - [X] 1.(UC 07.01) Users are now available to store the data offline
-
+ - [X] Finish the Project4's code base and done for bug checking
+ - [X] Create the test cases for Project4
+ - [X] Finish Code Documentation(For each source code file,have a brief introductory comment describing its purpose)
 ----------------------------------------------------
 ###Mar/12: (One Day before Project4 due)
- - [ ] update UML class diagram
- - [ ] update release plan for Project5
+ - [X] update UML class diagram
+ - [X] update release plan for Project5
 
 
 ====================
@@ -70,6 +67,9 @@
  - [ ] Finish the Edit Activity
    - [ ] 1.(UC 06.01) Add location
    - [ ] 2.For the latter US that will prbobaly be added by professor later.
+ - [ ] Finish the Synchronization Activity
+   - [ ] 1.(UC 07.01) Users are now available to store the data offline
+
 
 ###Mar/31
  - [ ] Finish the Project5'code base and done for bug checking
