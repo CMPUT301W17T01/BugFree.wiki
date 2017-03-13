@@ -12,6 +12,8 @@
 --
 * [Robotium](https://github.com/RobotiumTech/robotium) -- User scenario testing for Android
      * Author: Robotium Developers Group
+* [Mockito] (http://site.mockito.org/) -- Tasty mocking framework for unit tests in Java
+     * Author: Szczepan Faber and friends
 
 
 ## Code Used
