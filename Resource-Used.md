@@ -1,1 +1,1 @@
-na
+* [How to test Spinner in Unit Test] (http://bitbar.com/automated-ui-testing-android-applications-robotium/)
