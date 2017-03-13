@@ -13,11 +13,13 @@
  - [X] Finish the Login Page & Login Activity completely
     - [X] 1. (UC 03.01) Sign up
     - [X] 2. (UC 03.02) Sign in
- - [x] Finish the mainly part of Edit Activity except the location, allow user to send new mood
+ - [x] Finish the most part of EditMoodActivity except the location and image part, allow users to send new moods
     - [X] 1. (UC 02.01) Add trigger reason
     - [x] 2. selet time or use current time
-    
     - [X] 3. (UC 02.03) Add social situation
+    - [X] 4. (US 01.02.01)Add Emotional states 
+ - [X] Finish the ViewActivity
+    - [X] (US 01.04.01) Allow users to view the details for the mood events.
  - [x] Create the Home Page & part of Main Activity should be done
     - [X] 1. (UC 01.01) Add Mood Event
     - [X] 2. (UC 01.04) View Mood Event
@@ -62,8 +64,9 @@
    - [ ] 3.(UC 06.04) User can view mood within 5km in map
    - [ ] 4.Users are available to click bubble to view the details(optional)
    - [ ] 5.For the latter US that will prbobaly be added by professor later.
- -[ ] Finish the CreateEdit Activity
-  - [ ] (UC 02.02) Allow users to add photo 
+ - [ ] Finish the CreateMoodActivity
+   - [ ] (UC 02.02) Allow users to add photo
+ 
 ###Mar/24
  - [ ] Finish the Edit Activity
    - [ ] 1.(UC 06.01) Add location
