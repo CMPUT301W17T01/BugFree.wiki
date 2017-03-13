@@ -21,4 +21,4 @@ Welcome to the Bugfree wiki!
 
 * [Contribution Code](https://github.com/CMPUT301W17T01/BugFree/wiki/Contribution-Code)
 
-* [Resource Used] ()
+* [Resource Used] (https://github.com/CMPUT301W17T01/BugFree/wiki/Resource-Used)
