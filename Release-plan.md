@@ -68,7 +68,7 @@
  - [ ] Finish the CreateMoodActivity
    - [ ] (UC 02.02) Allow users to add photo
  - [ ] 1. Filter
-   - [ ] a. (UC 04.01) Sort by date
+   - [ ] a. Sort by date
  
 ###Mar/24
  - [ ] Finish the Edit Activity
