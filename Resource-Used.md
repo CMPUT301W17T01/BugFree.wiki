@@ -10,3 +10,4 @@
 * [Click on action bar menu item robotium] (http://stackoverflow.com/questions/15993314/clicking-on-action-bar-menu-items-in-robotium) Mar 11, 2017
 * [Json File](https://static.javadoc.io/com.google.code.gson/gson/2.6.2/com/google/gson/Gson.html) Mar 7, 2017
 * [set position in spinner](http://stackoverflow.com/questions/8769368/how-to-set-position-in-spinner) Mar 11, 2017
+* [Compare two dates](http://javarevisited.blogspot.ca/2012/02/3-example-to-compare-two-dates-in-java.html) Feb 26, 0217
