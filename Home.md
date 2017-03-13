@@ -20,3 +20,5 @@ Welcome to the Bugfree wiki!
 * [LICENSE](https://github.com/CMPUT301W17T01/BugFree/wiki/LICENSE)
 
 * [Contribution Code](https://github.com/CMPUT301W17T01/BugFree/wiki/Contribution-Code)
+
+* [Resource Used] ()
