@@ -1,3 +1,20 @@
+## Open Source Components
+### Android Application
+--
+* [Gson](https://github.com/google/gson) -- A Java library that convert objects into JSON String
+     * Author: Google
+* [Circleimageview](https://github.com/hdodenhof/CircleImageView) --A fast circular ImageView perfect for profile images
+     * Author: Henning Dodenhof
+* [Jest Droid](https://github.com/searchbox-io/Jest/tree/master/jest-droid) -- A java HTTP Rest Client for Elasticsearch
+     * Author: Searchly
+
+### Unit Testing
+--
+* [Robotium](https://github.com/RobotiumTech/robotium) -- User scenario testing for Android
+     * Author: Robotium Developers Group
+
+
+## Code Used
 * [How to test Spinner in Unit Test] (http://bitbar.com/automated-ui-testing-android-applications-robotium/) Mar 12, 2017
 * [How to test CheckBox in Unit Test] (http://stackoverflow.com/questions/9189011/how-to-test-checkboxes-in-custom-listviews-using-robotium-in-android) Mar 12, 2017
 * [Set Up Spinner] (http://stackoverflow.com/questions/16204372/the-type-new-adapterview-onitemselectedlistener-must-implement-the-inherited) Feb 20, 2017
@@ -10,4 +27,8 @@
 * [Click on action bar menu item robotium] (http://stackoverflow.com/questions/15993314/clicking-on-action-bar-menu-items-in-robotium) Mar 11, 2017
 * [Json File](https://static.javadoc.io/com.google.code.gson/gson/2.6.2/com/google/gson/Gson.html) Mar 7, 2017
 * [set position in spinner](http://stackoverflow.com/questions/8769368/how-to-set-position-in-spinner) Mar 11, 2017
-* [Compare two dates](http://javarevisited.blogspot.ca/2012/02/3-example-to-compare-two-dates-in-java.html) Feb 26, 0217
+* [Compare two dates](http://javarevisited.blogspot.ca/2012/02/3-example-to-compare-two-dates-in-java.html) Feb 26, 2017
+* [List Card View] (http://developer.android.com/training/material/lists-cards.html) Feb 25, 2017
+* [Elasticsearch Controller] (https://github.com/Raymundo1/lonelyTwitter/blob/elasticsearch/app/src/main/java/ca/ualberta/cs/lonelytwitter/ElasticsearchTweetController.java) Mar 4, 2017
+* [Toolbar inside CardView to create a popup menu (overflow icon)] (http://stackoverflow.com/questions/34641240/toolbar-inside-cardview-to-create-a-popup-menu-overflow-icon) Feb 28. 2017
+* [Robotium testing on options menu item click] (http://stackoverflow.com/questions/20611103/robotium-testing-on-options-menu-item-click) Mar 12. 2017
