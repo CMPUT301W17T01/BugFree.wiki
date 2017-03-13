@@ -5,3 +5,4 @@
 * [Set up Tab] (http://www.androidhive.info/2015/09/android-material-design-working-with-tabs/) Feb 25, 2017
 * [Combine menu and layout] (http://stackoverflow.com/questions/35648913/how-to-set-menu-to-toolbar-in-android) Feb 26, 2017
 * [Set menu item] (http://stackoverflow.com/questions/7479992/handling-a-menu-item-click-event-android) Feb 28, 2017
+* [Robotium test spinner] (http://robotiumsolo.blogspot.ca/2012/12/use-robotium-to-test-android-spinners.html) Mar 12, 2017
