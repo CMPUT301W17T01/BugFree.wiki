@@ -3,7 +3,7 @@
 --
 * [Gson](https://github.com/google/gson) -- A Java library that convert objects into JSON String
      * Author: Google
-* [Circleimageview](https://github.com/hdodenhof/CircleImageView) --A fast circular ImageView perfect for profile images
+* [Circleimageview](https://github.com/hdodenhof/CircleImageView) -- A fast circular ImageView perfect for profile images
      * Author: Henning Dodenhof
 * [Jest Droid](https://github.com/searchbox-io/Jest/tree/master/jest-droid) -- A java HTTP Rest Client for Elasticsearch
      * Author: Searchly
