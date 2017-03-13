@@ -9,3 +9,4 @@
 * [How to get the action bar Item tested] (http://stackoverflow.com/questions/32197136/how-to-get-the-action-bar-button-findviewbyid-seems-doesnt-work) Mar 11, 2017
 * [Click on action bar menu item robotium] (http://stackoverflow.com/questions/15993314/clicking-on-action-bar-menu-items-in-robotium) Mar 11, 2017
 * [Json File](https://static.javadoc.io/com.google.code.gson/gson/2.6.2/com/google/gson/Gson.html) Mar 7, 2017
+* [set position in spinner](http://stackoverflow.com/questions/8769368/how-to-set-position-in-spinner) Mar 11, 2017
