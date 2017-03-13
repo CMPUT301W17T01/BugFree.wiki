@@ -6,3 +6,5 @@
 * [Combine menu and layout] (http://stackoverflow.com/questions/35648913/how-to-set-menu-to-toolbar-in-android) Feb 26, 2017
 * [Set menu item] (http://stackoverflow.com/questions/7479992/handling-a-menu-item-click-event-android) Feb 28, 2017
 * [Robotium test spinner] (http://robotiumsolo.blogspot.ca/2012/12/use-robotium-to-test-android-spinners.html) Mar 12, 2017
+* [How to get the action bar Item tested] (http://stackoverflow.com/questions/32197136/how-to-get-the-action-bar-button-findviewbyid-seems-doesnt-work) Mar 11, 2017
+* [Click on action bar menu item robotium] (http://stackoverflow.com/questions/15993314/clicking-on-action-bar-menu-items-in-robotium) Mar 11, 2017
