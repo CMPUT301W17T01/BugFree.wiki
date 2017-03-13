@@ -58,8 +58,7 @@
 ##For Project Part 5: 
 
 ###Mar/17
-- [ ] 1. Filter
-    - [ ] a. (UC 04.01) View All My Mood History List 
+
  - [ ] Finish the Map Activity
    - [ ] 1.(UC 06.02) Users can view own filtered mood map
    - [ ] 2.(UC 06.03) Users can view filtered following list mood map
@@ -68,6 +67,8 @@
    - [ ] 5.For the latter US that will prbobaly be added by professor later.
  - [ ] Finish the CreateMoodActivity
    - [ ] (UC 02.02) Allow users to add photo
+ - [ ] 1. Filter
+   - [ ] a. (UC 04.01) View All My Mood History List 
  
 ###Mar/24
  - [ ] Finish the Edit Activity
