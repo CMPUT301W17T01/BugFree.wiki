@@ -19,7 +19,7 @@
     - [X] 3. (UC 02.03) Add social situation
     - [X] 4. (US 01.02.01)Add Emotional states 
  - [X] Finish the ViewActivity
-    - [X]  (US 01.04.01) Allow users to view the details for the mood events.
+    - [X] 1. (US 01.04.01) Allow users to view the details for the mood events.
  - [x] Create the Home Page & part of Main Activity should be done
     - [X] 1. (UC 01.01) Add Mood Event
     - [X] 2. (UC 01.04) View Mood Event
