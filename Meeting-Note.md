@@ -1,4 +1,4 @@
-meeting note
+Meeting note
 ============
 
 Feb/08/2017
@@ -138,21 +138,22 @@ Mar/9/2017  (With Shida)
 6. Yipeng: finished Friend Activity(almost).
 
 7. Talked about plan for part 5: Map and Add photo.
- - Standard for maps: Google maps
- - Also available: OpenStreetMap(OSM) (less people using it so less documentation about it)
- - Image:size limit: cannot upload a file that is too large: 
-     - Use the thumbnail
-     - Compress the original image
- - Should do both: take a picture/choose a photo from gallery
- - Can use BASE64 to compress image
+    - Standard for maps: Google maps
+    - Also available: OpenStreetMap(OSM) (less people using it so less documentation about it)
+    - Image:
+       - Size limit: cannot upload a file that is too large: 
+          - Use the thumbnail
+          - Compress the original image
+          - Can use BASE64 to compress image
+       - Should do both: take a picture/choose a photo from gallery
 
 8. Discussion about WOW factor.
-- Additional function. Something that fit with the app, should be a part of the app.
+    - Additional function. Something that fit with the app, should be a part of the app.
 
 Mar/11/2017
 ---------------
 1. Solve concerns, discussion about bug.
-2. Discussion about what has finished so far.
+2. Discussion about what we have finished so far.
 
 Mar/12/2017 (Through Skype)
 ---------------
@@ -162,4 +163,4 @@ Mar/12/2017 (Through Skype)
 
 Mar/13/2017
 ---------------
-1. Test data modification.
+1. Change in data for test, debug test classes.
