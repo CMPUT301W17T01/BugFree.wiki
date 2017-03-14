@@ -109,9 +109,57 @@ Additional models:
 Mar/2/2017 (With Shida)
 ---------------
 1. What we have finished (see meting notes above)
-2. Try to start elastic search first because it is very timie consuming
+2. Try to start elastic search first because it is very time consuming
  server index,type id... user the unique index for our own team.
 3. Discussion about project 2 feedback (UC) and elastic search
 
 Mar/3/2017
 ---------------
+1. Explore Elastic Search functions.
+2. Task: read Elastic search website about index and everything else.
+
+Mar/5/2017 (Meeting through Skype)
+---------------
+1. Decided to use Preference to share current user info.
+2. Detail discussion about Elastic Search
+
+Mar/9/2017  (With Shida)
+---------------
+1. Talked about how much did we finish
+
+2. Mengyang: update Mood activity
+
+3. Zhi: Finished Signin/Signup, the local Json file (User user) and the preference(currentUser) of the system.
+
+4. Heyue: Finished most part of filter activity.
+
+5. Xinlei: Main UI (Function, mostly done), Elastic search.
+
+6. Yipeng: finished Friend Activity(almost).
+
+7. Talked about plan for part 5: Map and Add photo.
+ - Standard for maps: Google maps
+ - Also available: OpenStreetMap(OSM) (less people using it so less documentation about it)
+ - Image:size limit: cannot upload a file that is too large: 
+     - Use the thumbnail
+     - Compress the original image
+ - Should do both: take a picture/choose a photo from gallery
+ - Can use BASE64 to compress image
+
+8. Discussion about WOW factor.
+- Additional function. Something that fit with the app, should be a part of the app.
+
+Mar/11/2017
+---------------
+1. Solve concerns, discussion about bug.
+2. Discussion about what has finished so far.
+
+Mar/12/2017 (Through Skype)
+---------------
+1. Update UML.
+2. Finish Documentation(JavaDoc).
+3. Final touch on existing bugs.
+
+Mar/13/2017
+---------------
+1. Test data modification.
