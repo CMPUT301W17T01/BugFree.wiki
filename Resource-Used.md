@@ -1,6 +1,6 @@
 ## Open Source Components
 ### Android Application
---
+---
 * [Gson](https://github.com/google/gson) -- A Java library that convert objects into JSON String
      * Author: Google
 * [Circleimageview](https://github.com/hdodenhof/CircleImageView) -- A fast circular ImageView perfect for profile images
@@ -9,7 +9,7 @@
      * Author: Searchly
 
 ### Unit Testing
---
+---
 * [Robotium](https://github.com/RobotiumTech/robotium) -- User scenario testing for Android
      * Author: Robotium Developers Group
 * [Mockito](http://site.mockito.org/) -- Tasty mocking framework for unit tests in Java
