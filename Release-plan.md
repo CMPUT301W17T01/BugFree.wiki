@@ -62,17 +62,18 @@
  - [ ] Finish the Map Activity
    - [ ] 1.(UC 06.02) Users can view own filtered mood map
    - [ ] 2.(UC 06.03) Users can view filtered following list mood map
-   - [ ] 3.(UC 06.04) User can view mood within 5km in map
+   - [X] 3.(UC 06.04) User can view mood within 5km in map
    - [ ] 4.Users are available to click bubble to view the details(optional)
    - [ ] 5.For the latter US that will prbobaly be added by professor later.
- - [ ] Finish the CreateMoodActivity
-   - [ ] (UC 02.02) Allow users to add photo
+ - [X] Finish the CreateMoodActivity
+   - [X] (UC 02.02) Allow users to add photo
  - [ ] 1. Filter
    - [ ] a. Sort by date
  
 ###Mar/24
- - [ ] Finish the Edit Activity
-   - [ ] 1.(UC 06.01) Add location
+ - [X] Finish the Edit Activity
+   - [X] 1.(UC 06.01) current location can be added
+   - [ ] 2.(UC 06.01) Users can choose any location
    - [ ] 2.For the latter US that will prbobaly be added by professor later.
  - [ ] Finish the Synchronization Activity
    - [ ] 1.(UC 07.01) Users are now available to store the data offline
