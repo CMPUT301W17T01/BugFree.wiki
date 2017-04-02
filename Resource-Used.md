@@ -36,4 +36,4 @@
 * [Elasticsearch Controller] (https://github.com/Raymundo1/lonelyTwitter/blob/elasticsearch/app/src/main/java/ca/ualberta/cs/lonelytwitter/ElasticsearchTweetController.java) Mar 4, 2017
 * [Toolbar inside CardView to create a popup menu (overflow icon)] (http://stackoverflow.com/questions/34641240/toolbar-inside-cardview-to-create-a-popup-menu-overflow-icon) Feb 28. 2017
 * [Robotium testing on options menu item click] (http://stackoverflow.com/questions/20611103/robotium-testing-on-options-menu-item-click) Mar 12. 2017
-* [Internet checker](http://stackoverflow.com/questions/1560788/how-to-check-internet-access-on-android-inetaddress-never-times-out)Mar 23,2017
+* [Internet checker] (http://stackoverflow.com/questions/1560788/how-to-check-internet-access-on-android-inetaddress-never-times-out) Mar 23,2017
