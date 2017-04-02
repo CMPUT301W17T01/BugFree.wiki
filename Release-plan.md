@@ -1,5 +1,5 @@
 ## For Project Part 3:
-###Feb/24
+### Feb/24
 
 --------------------------
  - [X] Addressing Feedback
@@ -8,8 +8,8 @@
  - [X] Finish the program's brief structure(I.E finished UI, basic button, name important variables...)
 
 ====================================
-##For Project Part 4:
-###Mar/05
+## For Project Part 4:
+### Mar/05
  - [X] Finish the Login Page & Login Activity completely
     - [X] 1. (UC 03.01) Sign up
     - [X] 2. (UC 03.02) Sign in
@@ -25,7 +25,7 @@
     - [X] 2. (UC 01.04) View Mood Event
 
 ----------------------------------------------------
-###Mar/10
+### Mar/10
  - [X] Finish the Home page & Main Activity
     - [X] 1. (UC 01.02) Users are available to Delete Mood Events
     - [X] 2. (UC 01.03) Users are available to Edit Mood Events
@@ -49,37 +49,37 @@
  - [X] Finish Code Documentation(For each source code file,have a brief introductory comment describing its purpose)
 
 ----------------------------------------------------
-###Mar/12: (One Day before Project4 due)
+### Mar/12: (One Day before Project4 due)
  - [X] update UML class diagram
  - [X] update release plan for Project5
 
 
 ====================
-##For Project Part 5: 
+## For Project Part 5: 
 
-###Mar/17
+### Mar/17
 
- - [ ] Finish the Map Activity
-   - [ ] 1.(UC 06.02) Users can view own filtered mood map
-   - [ ] 2.(UC 06.03) Users can view filtered following list mood map
+ - [X] Finish the Map Activity
+   - [X] 1.(UC 06.02) Users can view own filtered mood map
+   - [X] 2.(UC 06.03) Users can view filtered following list mood map
    - [X] 3.(UC 06.04) User can view mood within 5km in map
-   - [ ] 4.Users are available to click bubble to view the details(optional)
+   - [X] 4.Users are available to click bubble to view the details(optional)
    - [ ] 5.For the latter US that will prbobaly be added by professor later.
  - [X] Finish the CreateMoodActivity
    - [X] (UC 02.02) Allow users to add photo
- - [ ] 1. Filter
-   - [ ] a. Sort by date
+ - [x] 1. Filter
+   - [x] a. Sort by date
  
-###Mar/24
+### Mar/24
  - [X] Finish the Edit Activity
    - [X] 1.(UC 06.01) current location can be added
-   - [ ] 2.(UC 06.01) Users can choose any location
+   - [X] 2.(UC 06.01) Users can choose any location
    - [ ] 2.For the latter US that will prbobaly be added by professor later.
  - [ ] Finish the Synchronization Activity
    - [ ] 1.(UC 07.01) Users are now available to store the data offline
 
 
-###Mar/31
+### Mar/31
  - [ ] Finish the Project5'code base and done for bug checking
  - [ ] Create the test cases for Project5
  - [ ] FinishCode Documentation(For each source code file,have a brief introductory comment describing its purpose)
