@@ -7,7 +7,7 @@
      * Author: Henning Dodenhof
 * [Jest Droid](https://github.com/searchbox-io/Jest/tree/master/jest-droid) -- A java HTTP Rest Client for Elasticsearch
      * Author: Searchly
-* [MPAndroidChart] (https://github.com/PhilJay/MPAndroidChart) -- A Java library that enable us to use chart.
+* [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) -- A Java library that enable us to use chart.
      *Author: PhilJay
 
 ### Unit Testing
