@@ -80,5 +80,9 @@
 ### Mar/31
  - [X] Finish the Project5'code base and done for bug checking
  - [X] Create the test cases for Project5
+ - [X] Finish the Wow Factor
+   - [X] 1. User can block other participants
+   - [X] 2. User can see the stat of him/herself and all participants
  - [X] FinishCode Documentation(For each source code file,have a brief introductory comment describing its purpose)
  - [X] Finish Video Demo
+
