@@ -499,7 +499,7 @@ Trigger       | Click drawer - Stat in MainPage
 Precondition  | Want to see the mood state of user and all participants
 Postcondition |see the mood state of user and all participants
 Basic Flow    | <ol><li>Click drawer -Stat</li><li>System will display the Statistic of User and all participant in Chart and Text</li></ol>
-Exceptions    | <ul><li></li></ul>
+Exceptions    |
 Related Use Cases | UC 08.02
 Related User Stories | 
 Test Cases | 
