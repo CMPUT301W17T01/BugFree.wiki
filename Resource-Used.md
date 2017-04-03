@@ -44,3 +44,4 @@
 * [OpenStreetMap] (https://github.com/osmdroid/osmdroid/wiki/How-to-use-the-osmdroid-library) Mar 15, 2017
 * [Permissions Request] (https://developer.android.com/reference/android/support/v4/app/ActivityCompat.OnRequestPermissionsResultCallback.html) Mar 23,2017
 * [Current Location & Scaler OSM] (http://android-er.blogspot.ca/search?q=OpenStreetMap)
+* [Put marker on Map] (https://github.com/MKergall/osmbonuspack/wiki/Tutorial_2)
