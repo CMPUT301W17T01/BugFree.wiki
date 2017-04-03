@@ -486,7 +486,7 @@ Goal          | Save the data of the current user in local memory and post the c
 Trigger       | Change to the offline mode and create a new mood event
 Precondition  | The content of the posts are the same with when the application is online
 Postcondition | User’s own posts has been edited and stored in the local database, will be posted automatically when the internet is connected.
-Basic Flow    |<ol><li>Change the emulator or cell-phone to the offline or airplane mode</li><li>Return to the uMood application</li><li>Create a new mood event</li><li>Finish the create and click tick button at the top right corner</li><li>Changed the emulator or the cell-phone back to the online mode</li><li>The new mood event should be able to upload to online<li/></ol>
+Basic Flow    |<ol><li>Change the emulator or cell-phone to the offline or airplane mode</li><li>Return to the uMood application</li><li>Create a new mood event</li><li>Finish the create and click tick button at the top right corner</li><li>Changed the emulator or the cell-phone back to the online mode</li><li>The new mood event should be able to upload to online</li></ol>
 Exceptions    | <ul><li>Text too long</li><li>Photo size too big</li></ul>
 Related Use Cases | UC 01.01 & UC 01.02 & UC 01.03 & UC 01.04 & UC 02.01 & UC 02.02 & UC 02.03
 Related User Stories | US 07.01.01
