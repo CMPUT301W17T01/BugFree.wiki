@@ -13,8 +13,6 @@ Welcome to the Bugfree wiki!
 
 * [Meeting Note](https://github.com/CMPUT301W17T01/BugFree/wiki/Meeting-Note)
 
-* [Installation](https://github.com/CMPUT301W17T01/BugFree/wiki/Installation)
-
 * [LICENSE](https://github.com/CMPUT301W17T01/BugFree/wiki/LICENSE)
 
 * [Resource Used](https://github.com/CMPUT301W17T01/BugFree/wiki/Resource-Used)
