@@ -31,9 +31,9 @@
 * [Robotium test spinner] (http://robotiumsolo.blogspot.ca/2012/12/use-robotium-to-test-android-spinners.html) Mar 12, 2017
 * [How to get the action bar Item tested] (http://stackoverflow.com/questions/32197136/how-to-get-the-action-bar-button-findviewbyid-seems-doesnt-work) Mar 11, 2017
 * [Click on action bar menu item robotium] (http://stackoverflow.com/questions/15993314/clicking-on-action-bar-menu-items-in-robotium) Mar 11, 2017
-* [Json File](https://static.javadoc.io/com.google.code.gson/gson/2.6.2/com/google/gson/Gson.html) Mar 7, 2017
-* [set position in spinner](http://stackoverflow.com/questions/8769368/how-to-set-position-in-spinner) Mar 11, 2017
-* [Compare two dates](http://javarevisited.blogspot.ca/2012/02/3-example-to-compare-two-dates-in-java.html) Feb 26, 2017
+* [Json File] (https://static.javadoc.io/com.google.code.gson/gson/2.6.2/com/google/gson/Gson.html) Mar 7, 2017
+* [set position in spinner] (http://stackoverflow.com/questions/8769368/how-to-set-position-in-spinner) Mar 11, 2017
+* [Compare two dates] (http://javarevisited.blogspot.ca/2012/02/3-example-to-compare-two-dates-in-java.html) Feb 26, 2017
 * [List Card View] (http://developer.android.com/training/material/lists-cards.html) Feb 25, 2017
 * [Elasticsearch Controller] (https://github.com/Raymundo1/lonelyTwitter/blob/elasticsearch/app/src/main/java/ca/ualberta/cs/lonelytwitter/ElasticsearchTweetController.java) Mar 4, 2017
 * [Toolbar inside CardView to create a popup menu (overflow icon)] (http://stackoverflow.com/questions/34641240/toolbar-inside-cardview-to-create-a-popup-menu-overflow-icon) Feb 28. 2017
