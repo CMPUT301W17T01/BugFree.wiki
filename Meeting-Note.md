@@ -164,3 +164,20 @@ Mar/12/2017 (Through Skype)
 Mar/13/2017
 ---------------
 1. Change in data for test, debug test classes.
+
+
+Mar/23/2017
+---------------
+1. Map/Image debug
+
+Mar/30/2017
+---------------
+1. Offline debug
+
+Apr/1/2017
+---------------
+1. Finishing
+
+Apr/2/2017
+---------------
+1. Wrap up and video
