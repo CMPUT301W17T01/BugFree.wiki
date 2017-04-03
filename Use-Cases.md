@@ -307,7 +307,7 @@ Primary Actor | User
 Goal          | Check the followers who are following the user.
 Trigger       | Click the friends menu from the drawer, and click the Follower tap.
 Precondition  | User wants to see follower list
-Postcondition | the app shows the follower list
+Postcondition | The app shows the follower list
 Basic Flow    | <ol><li>Clicked the follower tab in filter UI</li><li>Show a list of followers.</li></ol>
 Exceptions    | <ul></ul>
 Related Use Cases | 
@@ -324,7 +324,7 @@ Goal          | Check the follow that the user are following to.
 Trigger       | Click the friends menu from the drawer, and click the Follower tap.
 Precondition  | User on the other interface.
 Postcondition | Jump to user’s follower’s list.
-Basic Flow    | <ol><li>Clicked the filter button</li><li>Choose from the friends option</li><li>Click the Following tab</li></ol>
+Basic Flow    | <ol><li>Clicked the followee tab in filter UI</li><li>Show a list of followees.</li></ol>
 Exceptions    | <ul></ul>
 Related Use Cases | 
 Related User Stories | US 04.02.01 & US 04.03.01 & US 04.04.01 & US 05.01.01
@@ -335,13 +335,13 @@ Test Cases    |
 ### UC 05.04
 Item          | Description
 :-----------: | :----------------
-Title         |   View All My Mood Following List
+Title         |   View followee's moodevent
 Primary Actor | User
-Goal          | View all my mood following list.
-Trigger       | Select the “Display all” checkbox in “Following” option of title bar.
-Precondition  | User wants to view all my mood following list.
-Postcondition | My mood following list will be displayed in the home page.
-Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Following” option in title bar.</li><li>Select “Display all” checkbox.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood following list, sorted by date and time, in reverse chronological order (most recent coming first).</li></ol>
+Goal          | View the most recent moodevent from my followee
+Trigger       | Select the “Display all” checkbox in “Following” tab of filter UI.
+Precondition  | User wants to view all followee's moodevent.
+Postcondition | Followee's moodevents will be displayed in the home page.
+Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Following” option in title bar.</li><li>Click the display all following moodevent.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood history list whose reason text contains a given word.</li></ol>
 Exceptions    | <ul></ul>
 Related Use Cases | UC 05.05 & UC 05.06 & UC 05.07
 Related User Stories | US 05.03.01
@@ -351,12 +351,12 @@ Test Cases    |
 ### UC 05.05
 Item          | Description
 :-----------: | :----------------
-Title         |   Filter My Mood Following List (occurred in the most recent week)
+Title         |   Filter followee's moodevent (occurred in the most recent week)
 Primary Actor | User
-Goal          | Filter my mood following list to show only mood events that occurred in the most recent week.
+Goal          | Filter followee's moodevent to show only mood events that occurred in the most recent week.
 Trigger       | Select the “The most recent week” option in “Following” option of title bar.
-Precondition  | User wants to view the mood following list occurred in the recent week.
-Postcondition | My mood following list which occurred in the most recent week will be displayed.
+Precondition  | User wants to view the followee's moodevent occurred in the recent week.
+Postcondition | User's followee's moodevent which occurred in the most recent week will be displayed.
 Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Following” option in title bar.</li><li>Select “The most recent week” checkbox.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood following list which occurred in the most recent week.</li></ol>
 Exceptions    | <ul></ul>
 Related Use Cases | UC 05.04 & UC 05.06 & UC 05.07
@@ -370,12 +370,12 @@ Test Cases    |
 ### UC 05.06
 Item          | Description
 :-----------: | :----------------
-Title         |   Filter My Mood Following List (with a particular emotional state)
+Title         |   Filter followee's moodevent (with a particular emotional state)
 Primary Actor | User
-Goal          | Filter my mood following list to show only mood events with a particular emotional state.
+Goal          | Filter followee's moodevent to show only mood events with a particular emotional state.
 Trigger       | Select a particular emotional state from “Emotional State” drop-down menu  in “Following” option of title bar.
-Precondition  | User wants to view the mood following list with a particular emotional state.
-Postcondition | My mood following list with a particular emotional state will be displayed.
+Precondition  | User wants to view the followee's moodevent with a particular emotional state.
+Postcondition | User's followee's moodevent with a particular emotional state will be displayed.
 Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Following” option in title bar.</li><li>Select a particular emotional state from “Emotional State” drop-down menu.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood following list with a particular emotional state.</li></ol>
 Exceptions    | <ul></ul>
 Related Use Cases | UC 05.04 & UC 05.05 & UC 05.07
@@ -388,12 +388,12 @@ Test Cases    |
 ### UC 05.07
 Item          | Description
 :-----------: | :----------------
-Title         |   Filter My Mood Following List (whose reason text contains a given word)
+Title         |   Filter followee's moodevent (whose reason text contains a given word)
 Primary Actor | User
-Goal          | Filter my mood following list to show only mood events whose reason text contains a given word.
+Goal          | Filter followee's moodevent to show only mood events whose reason text contains a given word.
 Trigger       | Enter a word in “Reason” input box in “Following” option of title bar.
-Precondition  | User wants to view the mood following list whose reason text contains a given word.
-Postcondition | My mood following list whose reason text contains a given word will be displayed.
+Precondition  | User wants to view the followee's moodevent whose reason text contains a given word.
+Postcondition | User's followee's moodevent whose reason text contains a given word will be displayed.
 Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Following” option in title bar.</li><li>Enter a word in “Reason” input box.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood following list whose reason text contains a given word.</li></ol>
 Exceptions    | <ul></ul>
 Related Use Cases | UC 05.04 & UA 05.05 & UC 05.06
@@ -408,9 +408,9 @@ Title         |   Add Current location
 Primary Actor | User
 Goal          | Add the current location of the user
 Trigger       | Click on Current location Checkbox in the Create or Edit UI
-Precondition  | The location will not be shown
-Postcondition | The current location of the user will be shown
-Basic Flow    | <ol><li>User check the Location checkbox</li><li>The current location is stored in the mood </li></ol>
+Precondition  | User want's to add current location to the moodevent
+Postcondition | Current moodevent has the current location
+Basic Flow    | <ol><li>User check the Location checkbox in Edit/create UI</li><li>The current location is stored in the mood </li></ol>
 Exceptions    | <ul><li>Lost connection</li></ul>
 Related Use Cases | UC 01.01& UC 06.02
 Related User Stories | US 06.01.01 
@@ -423,8 +423,8 @@ Title         |   Add customized location
 Primary Actor | User
 Goal          | Add the customized location of the user
 Trigger       | Click on Choose Location TextView in the Create or Edit UI
-Precondition  | The location will not be shown
-Postcondition | The location chosen by the user will be shown
+Precondition  | User want add a customized location to the moodevent
+Postcondition | A customized location is added to the moodevent
 Basic Flow    | <ol><li>User check Choose Location TextView</li><li>System starts a new activity shows the map and the current location of the user</li><li>User long press on the location which the user would like to choose</li>><li>User Click on the tick item to finish the adding or the clear item to clear the choice </li></ol>
 Exceptions    | <ul><li>Lost connection</li></ul>
 Related Use Cases | UC 01.01& UC 06.02
@@ -529,7 +529,7 @@ Primary Actor | User
 Goal          | Block the Participant
 Trigger       | Click the menu (Add Block) in MainPage
 Precondition  | User want to block the participant
-Postcondition |the participant who user blocks will cannot follow the user 
+Postcondition | the participant who user blocks cannot follow the user 
 Basic Flow    | <ol><li>If the participant has followed user, click drawer - Friends in MainPage to remove this follower </li><li>Click the menu (Add Block) in MainPage</li><li>Enter the participant ID which user want to block</li><li>Press Done</li><li>Click drawer - Block List in Mainpage to see the Block List</li></ol>
 Exceptions    | 
 Related Use Cases | US 08.01
@@ -543,8 +543,8 @@ Title         |   Wow Factor -Statistic
 Primary Actor | User
 Goal          | See the Mood State Statistic of User and all participants
 Trigger       | Click drawer - Stat in MainPage
-Precondition  | Want to see the mood state of user and all participants
-Postcondition |see the mood state of user and all participants
+Precondition  | User want to see the mood state of user and all participants
+Postcondition | see the mood state of user and all participants
 Basic Flow    | <ol><li>Click drawer -Stat</li><li>System will display the Statistic of User and all participant in Chart and Text</li></ol>
 Exceptions    |
 Related Use Cases | UC 08.02
