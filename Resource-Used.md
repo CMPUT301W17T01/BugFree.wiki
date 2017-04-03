@@ -43,3 +43,4 @@
 * [Check file exist] (http://stackoverflow.com/questions/8867334/check-if-a-file-exists-before-calling-openfileinput) Mar 1, 2017
 * [OpenStreetMap] (https://github.com/osmdroid/osmdroid/wiki/How-to-use-the-osmdroid-library) Mar 15, 2017
 * [Permissions Request] (https://developer.android.com/reference/android/support/v4/app/ActivityCompat.OnRequestPermissionsResultCallback.html) Mar 23,2017
+* [Current Location & Scaler OSM] (http://android-er.blogspot.ca/search?q=OpenStreetMap)
