@@ -64,7 +64,6 @@
    - [X] 2.(UC 06.03) Users can view filtered following list mood map
    - [X] 3.(UC 06.04) User can view mood within 5km in map
    - [X] 4.Users are available to click bubble to view the details(optional)
-   - [ ] 5.For the latter US that will prbobaly be added by professor later.
  - [X] Finish the CreateMoodActivity
    - [X] (UC 02.02) Allow users to add photo
  - [x] 1. Filter
@@ -74,13 +73,12 @@
  - [X] Finish the Edit Activity
    - [X] 1.(UC 06.01) current location can be added
    - [X] 2.(UC 06.01) Users can choose any location
-   - [ ] 2.For the latter US that will prbobaly be added by professor later.
- - [ ] Finish the Synchronization Activity
-   - [ ] 1.(UC 07.01) Users are now available to store the data offline
+ - [X] Finish the Synchronization Activity
+   - [X] 1.(UC 07.01) Users are now available to store the data offline
 
 
 ### Mar/31
- - [ ] Finish the Project5'code base and done for bug checking
- - [ ] Create the test cases for Project5
- - [ ] FinishCode Documentation(For each source code file,have a brief introductory comment describing its purpose)
- - [ ] Finish Video Demo
+ - [X] Finish the Project5'code base and done for bug checking
+ - [X] Create the test cases for Project5
+ - [X] FinishCode Documentation(For each source code file,have a brief introductory comment describing its purpose)
+ - [X] Finish Video Demo
