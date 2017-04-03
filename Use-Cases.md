@@ -473,3 +473,33 @@ Exceptions    | <ul><li>Text too long</li><li>Photo size too big</li></ul>
 Related Use Cases | UC 01.01 & UC 01.02 & UC 01.03 & UC 01.04 & UC 02.01 & UC 02.02 & UC 02.03
 Related User Stories | US 07.01.01
 Test Cases | 
+
+### UC 08.01
+Item          | Description
+:-----------: | :----------------
+Title         |   Wow Factor - Block List
+Primary Actor | User
+Goal          | Block the Participant
+Trigger       | Click the menu (Add Block) in MainPage
+Precondition  | User want to block the participant
+Postcondition |the participant who user blocks will cannot follow the user 
+Basic Flow    | <ol><li>If the participant has followed user, click drawer - Friends in MainPage to remove this follower </li><li>Click the menu (Add Block) in MainPage</li><li>Enter the participant ID which user want to block</li><li>Press Done</li><li>Click drawer - Block List in Mainpage to see the Block List</li></ol>
+Exceptions    | 
+Related Use Cases | US 08.01
+Related User Stories | 
+Test Cases | 
+
+### UC 08.02
+Item          | Description
+:-----------: | :----------------
+Title         |   Wow Factor -Statistic
+Primary Actor | User
+Goal          | See the Mood State Statistic of User and all participants
+Trigger       | Click drawer - Stat in MainPage
+Precondition  | Want to see the mood state of user and all participants
+Postcondition |see the mood state of user and all participants
+Basic Flow    | <ol><li>Click drawer -Stat</li><li>System will display the Statistic of User and all participant in Chart and Text</li></ol>
+Exceptions    | <ul><li></li></ul>
+Related Use Cases | UC 08.02
+Related User Stories | 
+Test Cases | 
