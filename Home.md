@@ -1,5 +1,8 @@
 Welcome to the Bugfree wiki!
 
+* Please check out our video demo
+   - [Video](https://www.youtube.com/watch?v=xHTmTbLj4ZU&feature=youtu.be)
+
 * Requirements Specification
     - [Use Cases](https://github.com/CMPUT301W17T01/BugFree/wiki/Use-Cases)
     - [Test Cases](https://github.com/CMPUT301W17T01/BugFree/wiki/Test-Cases)
