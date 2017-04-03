@@ -8,7 +8,9 @@
 * [Jest Droid](https://github.com/searchbox-io/Jest/tree/master/jest-droid) -- A java HTTP Rest Client for Elasticsearch
      * Author: Searchly
 * [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) -- A Java library that enable us to use chart.
-     *Author: PhilJay
+     * Author: PhilJay
+* [osmdroid](https://github.com/osmdroid/osmdroid) -- A (almost) full/free replacement for Android's MapView (v1 API) class.
+     * Author: osmdroid
 
 ### Unit Testing
 ---
@@ -37,3 +39,6 @@
 * [Toolbar inside CardView to create a popup menu (overflow icon)] (http://stackoverflow.com/questions/34641240/toolbar-inside-cardview-to-create-a-popup-menu-overflow-icon) Feb 28. 2017
 * [Robotium testing on options menu item click] (http://stackoverflow.com/questions/20611103/robotium-testing-on-options-menu-item-click) Mar 12. 2017
 * [Internet checker] (http://stackoverflow.com/questions/1560788/how-to-check-internet-access-on-android-inetaddress-never-times-out) Mar 23,2017
+* [Current Position] (http://javapapers.com/android/get-current-location-in-android/) Mar 15,2017
+* [Check file exist] (http://stackoverflow.com/questions/8867334/check-if-a-file-exists-before-calling-openfileinput) Mar 1, 2017
+* [OpenStreetMap] (https://github.com/osmdroid/osmdroid/wiki/How-to-use-the-osmdroid-library) Mar 15, 2017
