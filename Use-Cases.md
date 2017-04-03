@@ -113,7 +113,7 @@ Goal          | Add textual explanation to explain the mood
 Trigger       | Click on the input box
 Precondition  | The input box is blank
 Postcondition | Shows the input of the user
-Basic Flow    | <ol><li>User move to edit page</li><li></li><li>User input text(20 characters or 3 words) in Reason</li><li>System store the text in the database</li></ol>
+Basic Flow    | <ol><li>User move to edit page</li><li>User input text(20 characters or 3 words) in Reason</li><li>System store the text in the database</li></ol>
 Exceptions    | <ul><li>Text too long</li></ul>
 Related Use Cases | UC 01.01
 Related User Stories | US 01.01.01
@@ -139,11 +139,11 @@ Item          | Description
 :-----------: | :----------------
 Title         |   Add social situation
 Primary Actor | User
-Goal          | Add a  social situation for the user
+Goal          | Add a  social situation for the moodevent
 Trigger       | Click on the pull down menu of Social Situation
-Precondition  | The social situation is blank
-Postcondition | The social situation is chosen by the user
-Basic Flow    | <ol><li>User click on the pull down menu of Social Situation</li><li>System stores the social situation of the user into the database</li></ol>
+Precondition  | User want to add a social situation to the moodevent
+Postcondition | moodevent have the selected social situation
+Basic Flow    | <ol><li>In edit/create page, user click on the pull down menu of Social Situation</li><li>User pick a social situation they want</li><li>System stores the social situation to the moodevent when user clicks the tick on the top right corner of the edit/create page</li></ol>
 Exceptions    | <ul><li>The social situation is unselected</li></ul>
 Related Use Cases | UC 01.01
 Related User Stories | US 02.04.01
@@ -170,10 +170,10 @@ Title         |  Sign up
 Primary Actor | User
 Goal          | Add new account for user
 Trigger       | Click sign up
-Precondition  | new user or exist user who want a new account
-Postcondition | get a new account with unique username
-Basic Flow    | <ol><li>System prompt “No account yet? Create one</li><li>User clicks the link of “No account yet? Create one”</li><li>System shows the EditText Username </li><li>User type in his/her unique username</li><li>User clicks sign up button</li></ol>
-Exceptions    | <ul><li>the Username which User sign up is used by other user </li></ul>
+Precondition  | new user or exist user wants a new account
+Postcondition | a new account with unique username created
+Basic Flow    | <ol><li>User clicks the "create account button" in signin page</li><li>User enter an unique account name in sign up page</li><li>User clicks sign up button</li></ol>
+Exceptions    | <ul><li>Duplicate account name</li></ul>
 Related Use Cases | 
 Related User Stories | US 03.01.01
 Test Cases | 
@@ -190,9 +190,9 @@ Title         |   Sign in
 Primary Actor | User
 Goal          | Sign in the user’s account
 Trigger       | Click the sign in button 
-Precondition  | User already had a account
-Postcondition | sign in the account of user
-Basic Flow    | <ol><li>System shows the EditText where user enter the username</li><li>User enter the username</li><li>System check the username show all the user’s data in next screen </li></ol>
+Precondition  | User already had a account and want to sing in
+Postcondition | main page of the account shows
+Basic Flow    | <ol><li>System shows signin page</li><li>User enter the username</li><li>System check the username, show all the user’s and folowee's moodevent as a list view </li></ol>
 Exceptions    | <ul><li>Can’t find the username</li></ul>
 Related Use Cases | 
 Related User Stories | US 03.01.01
@@ -207,7 +207,7 @@ Goal          | Log out the user’s account
 Trigger       | Click the Logout button in DrawerLayout 
 Precondition  | User already log in the application
 Postcondition | User log out,  appear log in  interface
-Basic Flow    | <ol><li>User draw the drawerlayout from Home interface</li><li>System shows the drawer</li><li>User clicks Log out</li><li>System shows log in interface</li></ol>
+hBasic Flow    | <ol><li>User click the button on top left corner in the home interface</li><li>System shows the drawer</li><li>User clicks Log out</li><li>System shows log in interface</li></ol>
 Exceptions    | <ul></ul>
 Related Use Cases | UC 03.02
 Related User Stories | US 03.01.01
@@ -221,7 +221,7 @@ Item          | Description
 Title         |   View All My Mood History List
 Primary Actor | User
 Goal          | View all my mood history list.
-Trigger       | Select the “Display all” checkbox in “Myself” option of title bar.
+Trigger       | Select the “Display all” checkbox in “Myself” tab of filter UI.
 Precondition  | User wants to view all my mood history list.
 Postcondition | My mood history list will be displayed in the home page.
 Basic Flow    | <ol><li>Click “Filter” button in drawer.</li><li>Choose “Myself” option in title bar.</li><li>Select “Display all” checkbox.</li><li>Press “tick” in the top right corner.</li><li>Jump to the home page.</li><li>The home page displays my mood history list, sorted by date and time, in reverse chronological order (most recent coming first).</li></ol>
@@ -291,7 +291,7 @@ Goal          | Accept or decline the participant’s permission.
 Trigger       | Click the notification tab.
 Precondition  | Another participant ask to follow the user.
 Postcondition |  A new follower is added/ isn’t added.
-Basic Flow    | <ol><li>Clicked the notification button</li><li>Show a list of pending permission from other participants</li><li>Each participant with two options: Accept and Decline</li>Once the Accept option is chosen: A new follower is added. Once the Decline option is chosen: stay the same</ol>
+Basic Flow    | <ol><li>Clicked the notification tab in filter UI</li><li>Show a list of pending permission from other participants</li><li>Each participant with two options: Accept and Decline</li>Once the Accept option is chosen: A new follower is added. Once the Decline option is chosen: stay the same</ol>
 Exceptions    | <ul></ul>
 Related Use Cases | 
 Related User Stories | US 05.02.01
@@ -306,9 +306,9 @@ Title         |  View the followers list.
 Primary Actor | User
 Goal          | Check the followers who are following the user.
 Trigger       | Click the friends menu from the drawer, and click the Follower tap.
-Precondition  | User on the other interface.
-Postcondition | Jump to user’s follower’s list.
-Basic Flow    | <ol><li>Clicked the filter button</li><li>Choose from the friends option</li><li>Click the Follower tab</li></ol>
+Precondition  | User wants to see follower list
+Postcondition | the app shows the follower list
+Basic Flow    | <ol><li>Clicked the follower tab in filter UI</li><li>Show a list of followers.</li></ol>
 Exceptions    | <ul></ul>
 Related Use Cases | 
 Related User Stories | US 04.02.01 & US 04.03.01 & US 04.04.01 & US 05.02.01
