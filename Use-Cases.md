@@ -26,7 +26,8 @@
 <li>05.06 Filter My Mood Following List (with a particular emotional state)</li> 
 <li>05.07 Filter My Mood Following List (whose reason text contains a given word)</li> </ul>
 ------------------------------
-<ul><li>06.01 Add location</li>
+<ul><li>06.01.01 Add current location</li>
+<ul><li>06.01.02 Add customized location</li>
 <li>06.02 View my filtered mood map</li>
 <li>06.03 View filtered following list mood map</li>
 <li>06.04 View mood within 5km</li></ul>
@@ -400,20 +401,36 @@ Related User Stories | US 05.06.01
 Test Cases    | 
 
 
-### UC 06.01
+### UC 06.01.01
 Item          | Description
 :-----------: | :----------------
-Title         |   Add location
+Title         |   Add Current location
 Primary Actor | User
 Goal          | Add the current location of the user
-Trigger       | Click on location button
+Trigger       | Click on Current location Checkbox in the Create or Edit UI
 Precondition  | The location will not be shown
 Postcondition | The current location of the user will be shown
-Basic Flow    | <ol><li>User click on the Location button</li><li>System starts a new activity shows the map and the current location of the user</li><li>User choose to use the current location or change to another location</li></ol>
+Basic Flow    | <ol><li>User check the Location checkbox</li><li>The current location is stored in the mood </li></ol>
 Exceptions    | <ul><li>Lost connection</li></ul>
 Related Use Cases | UC 01.01& UC 06.02
-Related User Stories | US 06.01.01 & US 06.02.01
+Related User Stories | US 06.01.01 
 Test Cases    | 
+
+### UC 06.01.02
+Item          | Description
+:-----------: | :----------------
+Title         |   Add customized location
+Primary Actor | User
+Goal          | Add the customized location of the user
+Trigger       | Click on Choose Location TextView in the Create or Edit UI
+Precondition  | The location will not be shown
+Postcondition | The location chosen by the user will be shown
+Basic Flow    | <ol><li>User check Choose Location TextView</li><li>System starts a new activity shows the map and the current location of the user</li><li>User long press on the location which the user would like to choose</li>><li>User Click on the tick item to finish the adding or the clear item to clear the choice </li></ol>
+Exceptions    | <ul><li>Lost connection</li></ul>
+Related Use Cases | UC 01.01& UC 06.02
+Related User Stories | US 06.01.01 
+Test Cases    | 
+
 
 ### UC 06.02
 Item          | Description
@@ -452,13 +469,14 @@ Title         |  View mood within 5km
 Primary Actor | User
 Goal          | Display mood from all the participants occurred within 5 km of current location in map form
 Trigger       | Click on the filter button on top right of the map page
-Precondition  | User want to see moods by all the participants from 5km of the current location in map form
+Precondition  | User want to see moods by all the participants from 5km of the current location in map form and there is no choice in the Filter
 Postcondition | Display change to map showing mood from all the participants from 5km of the current location in map form
-Basic Flow    | <ol><li>User clicks the filter button on map view, a map will show moods created by all participants within 5 km </li>  <li> User will see those moods in pin form</li> <li> The user will have to click on the pin to see the detail information of the selected mood </li>  <li>User can click on the home button (in house shape, on top of the page) if the user want to go back to home pag.</li></ol>
+Basic Flow    | <ol><li>User clicks the filter button on map view, a map will show the most recent moods created by all participants within 5 km </li>  <li> User will see those moods in pin form</li> <li> The user will have to click on the pin to see the detail information of the selected mood </li>  <li>User can click on the home button (in house shape, on top of the page) if the user want to go back to home pag.</li></ol>
 Exceptions    | <ul></ul>
 Related Use Cases | UC 04.01& UC 01.05
 Related User Stories | US 06.01.01& US 06.04.01
 Test Cases | 
+
 
 ### UC 07.01
 Item          | Description
