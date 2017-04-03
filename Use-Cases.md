@@ -33,6 +33,8 @@
 ------------------------------
 <ul><li>07.01 Offline</li></ul>
 --------------------------------
+<ul><li>08.01 Wow Factor - Block List</li></ul>
+<ul><li>08.02 Wow Factor - Statistic </li></ul>
 
 
 ### UC 01.01
